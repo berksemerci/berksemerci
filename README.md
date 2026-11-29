@@ -1,8 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:3a3a3a&height=160&section=header&text=Berk%20Semerci&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=IT%20Specialist%20%C2%B7%20Software%20Engineer%20%C2%B7%20Project%20Manager&descAlignY=60&descSize=16" width="100%" alt="Berk Semerci" />
-
 <div align="center">
 
-<img src="https://berksemerci.com/images/profile-8bit-enji.png" alt="Berk Semerci, 8-bit avatar" width="110" />
+<img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/profile-8bit-bw.png" alt="Berk Semerci, 8-bit avatar" width="110" />
 
 <a href="https://berksemerci.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=A3A3A3&center=true&vCenter=true&width=560&lines=I+turn+technical+complexity+into+working+systems.;10%2B+years+of+software%2C+GIS%2C+agile+and+AI.;Shipping+open-source+desktop+tools.;Building+small+games+for+the+browser." alt="Typing intro" />
@@ -59,31 +57,25 @@ languages: [Turkish, English]
 
 ## 🏗️ Built for real operations
 
-Production systems I've developed or led for field and business operations:
+Production systems I've developed or led for field and business operations, mostly with **C#, ASP.NET, GMap.NET, ESRI, MySQL and PostgreSQL**:
 
-| System | What it does | Role | Stack |
-| --- | --- | --- | --- |
-| 🛣️ **Road Identity Information System** | GIS web platform for road network data, asset inventory and infrastructure attributes across large areas | Project Manager | ESRI · PostgreSQL · ASP.NET · NoSQL |
-| 🏗️ **Daily Manufacturing & Inspection** | Daily construction progress and digital road inspections for QA/QC | Project Manager | ASP.NET · MySQL · NoSQL |
-| 🚧 **Guardrail Tender & Progress System** | Progress payments for guardrail installations with map-based visualization and automated reports | Developer | C# · GMap.NET · MySQL |
-| 📍 **Activity Tracking Program** | Field activity tracking with real-time location analytics and detailed logs | Developer | C# · GMap.NET · MySQL |
-| 📦 **Warehouse & Consumables Tracking** | Stock levels, material usage and procurement tracking | Developer | C# · MySQL · SpreadsheetLight |
+- 🛣️ **Road Identity Information System**: GIS platform for road networks and asset inventory *(Project Manager)*
+- 🏗️ **Daily Manufacturing & Inspection**: construction progress and digital road inspections *(Project Manager)*
+- 🚧 **Guardrail Tender & Progress System**: map-based progress payments and reports *(Developer)*
+- 📍 **Activity Tracking** and 📦 **Warehouse Tracking**: field activity and inventory systems *(Developer)*
 
 ## 🎮 Web lab
 
-Small ideas, shipped as playable interfaces. Each one runs in the browser at [berksemerci.com](https://berksemerci.com):
-
-| | Game / Tool | What it is |
-| :---: | --- | --- |
-| 🔢 | **[Sudoku](https://berksemerci.com/projects/Sudoku/)** | The classic logic puzzle with generated boards and multiple difficulty levels |
-| 🎨 | **[Color Blast](https://berksemerci.com/projects/ColorBlast/)** | Match color patterns in a puzzle that gets harder as you go |
-| 🏒 | **[Neon Hockey](https://berksemerci.com/projects/NeonHockey/)** | Neon air hockey with custom collision physics |
-| 🐍 | **[Neon Snake](https://berksemerci.com/projects/Snake/)** | A neon take on classic Snake |
-| 🧱 | **[Cuberis](https://berksemerci.com/projects/Cuberis/)** | Rotate falling blocks and clear rows |
-| 👻 | **[Dobisko](https://berksemerci.com/projects/Dobisko/)** | Dodge ghosts and rack up points in a retro maze |
-| ➗ | **[Math Adventure](https://berksemerci.com/projects/MathPoly/)** | Math practice with dynamic questions and game-style progression |
-| 🌈 | **[Colorex](https://berksemerci.com/projects/Colorex/)** | Random HEX color generator for web design |
-| ⬇️ | **[Download Calculator](https://berksemerci.com/projects/DownloadCalculator/)** | Estimate download time from file size and connection speed |
+Small browser games and tools, playable at [berksemerci.com](https://berksemerci.com):
+[Sudoku](https://berksemerci.com/projects/Sudoku/) ·
+[Color Blast](https://berksemerci.com/projects/ColorBlast/) ·
+[Neon Hockey](https://berksemerci.com/projects/NeonHockey/) ·
+[Neon Snake](https://berksemerci.com/projects/Snake/) ·
+[Cuberis](https://berksemerci.com/projects/Cuberis/) ·
+[Dobisko](https://berksemerci.com/projects/Dobisko/) ·
+[Math Adventure](https://berksemerci.com/projects/MathPoly/) ·
+[Colorex](https://berksemerci.com/projects/Colorex/) ·
+[Download Calculator](https://berksemerci.com/projects/DownloadCalculator/)
 
 ## 🛠️ Tech stack
 
@@ -128,50 +120,8 @@ Small ideas, shipped as playable interfaces. Each one runs in the browser at [be
 ![Claude](https://img.shields.io/badge/Claude-0a0a0a?style=flat-square&logo=claude&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-0a0a0a?style=flat-square&logo=openai&logoColor=white)
 
-## 🧭 Career timeline
-
-```text
-2025 ── now   ▸ IT Specialist                 IT infrastructure, security, digital transformation
-2020 ── 2025  ▸ Project Manager               Agile/Scrum delivery, budgets, stakeholders
-2017 ── 2020  ▸ Project Analyst               Requirements, data structures, workflow modeling
-2015 ── 2017  ▸ Object-Oriented Programmer    Modular apps, design patterns, scalable codebases
-```
-
-## 🎓 Certifications
-
-| Year | Certificate | Issuer |
-| :---: | --- | --- |
-| 2026 | 🤖 Machine Learning Specialization | DeepLearning.AI & Stanford University |
-| 2026 | 🧠 AI Engineering Professional Certificate | IBM |
-| 2026 | 🛡️ Cybersecurity Analyst Professional Certificate | Microsoft |
-| 2025 | 📊 Data Analyst Professional Certificate | IBM |
-| 2025 | 📋 Project Management Professional Certificate | Google |
-| 2024 | 💼 Mini MBA Certificate | TOBB ETÜ |
-| 2024 | 📐 Project Management (PMBOK Aligned) | TOBB ETÜ |
-| 2022 | 🔐 ISO 27001 Information Security Management | TOBB ETÜ |
-| 2021 | 🖥️ IT Support Professional Certificate | Google |
-
-Every certificate is listed with its verification record on [berksemerci.com](https://berksemerci.com/portfolio/).
-
-## 📊 GitHub stats
+## 📊 Used languages
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=berksemerci&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&icon_color=ffffff&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=berksemerci&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&langs_count=8" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=berksemerci&hide_border=true&background=0a0a0a&ring=ffffff&fire=ff513e&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=a3a3a3&sideNums=a3a3a3&dates=737373&stroke=262626" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=berksemerci&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&langs_count=8&card_width=420&custom_title=Used%20Languages" alt="Used languages" />
 </div>
-
-## 📬 Connect with me
-
-<p align="left">
-  <a href="https://berksemerci.com"><img src="https://img.shields.io/badge/Website-0a0a0a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="mailto:contact@berksemerci.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email" /></a>
-  <a href="https://x.com/Berk_Semerci"><img src="https://skillicons.dev/icons?i=twitter" width="40" alt="X" /></a>
-  <a href="https://bsky.app/profile/berksemerci.bsky.social"><img src="https://skillicons.dev/icons?i=bluesky" width="40" alt="Bluesky" /></a>
-  <a href="https://github.com/berksemerci"><img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub" /></a>
-</p>
-
-Open to collaboration on IT, GIS, AI and open-source tools. If something here saved you time, [**buy me a coffee ☕**](https://buymeacoffee.com/berksemerci).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a3a3a,100:0a0a0a&height=100&section=footer" width="100%" alt="" />
