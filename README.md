@@ -22,11 +22,11 @@
 
 ## 👋 About me
 
-IT specialist in **Istanbul** with **10+ years** in software engineering, project management, GIS and AI. I turn technical complexity into reliable, working systems.
+IT specialist in **Istanbul** with **10+ years** of writing code, leading software teams and building with AI. I turn technical complexity into reliable, working systems.
 
-- 🔭 **Now:** leading IT infrastructure and digital transformation
-- 🌱 **Learning:** machine learning, AI engineering and cybersecurity
-- 💬 **Ask me about:** C#/.NET, GIS systems, Agile delivery and open-source tools
+- 💻 **Code:** desktop, web and CLI tools in C#, Python, TypeScript and Rust
+- 📋 **Lead:** Agile teams, IT infrastructure and digital transformation
+- 🤖 **AI:** machine learning models and AI-assisted development workflows
 
 ## 🚀 What I do
 
