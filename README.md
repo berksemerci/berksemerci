@@ -22,60 +22,35 @@
 
 ## 👋 About me
 
-I'm an IT specialist based in **Istanbul 🇹🇷** with **10+ years** across software engineering, agile project management, GIS systems and AI. I bring these together to build clear, reliable and sustainable digital products, from desktop tools for field operations to web platforms that manage entire road networks.
+IT specialist in **Istanbul** with **10+ years** in software engineering, project management, GIS and AI. I turn technical complexity into reliable, working systems.
 
-```yaml
-name:      Berk Semerci
-role:      IT Specialist
-location:  Istanbul, Türkiye
-experience: 10+ years
-focus:     [IT infrastructure, digital transformation, AI engineering, GIS]
-currently: overseeing IT infrastructure & leading cross-functional teams
-learning:  machine learning, AI engineering, cybersecurity
-languages: [Turkish, English]
-```
-
-> *“Try not to become a man of success, but rather try to become a man of value.”* — Albert Einstein
+- 🔭 **Now:** leading IT infrastructure and digital transformation
+- 🌱 **Learning:** machine learning, AI engineering and cybersecurity
+- 💬 **Ask me about:** C#/.NET, GIS systems, Agile delivery and open-source tools
 
 ## 🚀 What I do
 
-- 🏢 **IT Infrastructure & Digital Transformation**: running IT operations end to end, with system security and business goals kept in line.
-- 📋 **Agile Project Management**: delivering software projects with Scrum, budgets, roadmaps and stakeholder communication (PMBOK, ISO 27001).
-- 💻 **Software Development**: modular desktop and web applications built on OOP principles and design patterns.
-- 🗺️ **GIS Systems**: map-based road networks, asset inventories and location tracking for field work.
-- 🤖 **AI & Machine Learning**: models with TensorFlow, PyTorch and scikit-learn, plus AI-assisted development workflows.
-- 🛠️ **Open-Source Tools**: offline, cross-platform desktop apps that solve everyday annoyances.
+- 🏢 **IT Infrastructure**: secure, reliable systems aligned with business goals
+- 📋 **Project Management**: Agile and Scrum delivery, from roadmap to release
+- 💻 **Software Development**: modular desktop and web apps built on OOP principles
+- 🗺️ **GIS**: road networks, asset inventories and field tracking on the map
+- 🤖 **AI & ML**: models with TensorFlow, PyTorch and scikit-learn
 
 ## 🌟 Highlights
 
-| Project | What it is | Release |
+| Project | What it is | |
 | --- | --- | --- |
-| 📄 **[We Hate PDF](https://github.com/berksemerci/we-hate-pdf)** | PDF chores, done fast. Merge, split, organize, compress, stamp, OCR and convert PDFs to Word, Excel and images, fully offline. No sign-up, no cloud, no telemetry. Windows · macOS · Linux. | [![release](https://img.shields.io/github/v/release/berksemerci/we-hate-pdf?style=flat-square&label=&color=ff513e)](https://github.com/berksemerci/we-hate-pdf/releases/latest) |
-| 🌐 **[NetFix](https://github.com/berksemerci/netfix)** | Fix your connection in one click. Flush DNS, renew IP, switch DNS providers, manage the system proxy and find the clearest Wi-Fi channel. Native desktop app + CLI in Rust. | [![release](https://img.shields.io/github/v/release/berksemerci/netfix?style=flat-square&label=&color=5B8CFF)](https://github.com/berksemerci/netfix/releases/latest) |
-| ⚽ **[Saha Planı](https://sahaplanionline.vercel.app)** | Mobile-friendly tactics board for amateur football teams (7v7 to 11v11): formations, man marking, zonal defence, runs and free drawing. Runs in the browser, no sign-up. | [![repo](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/sahaplani.online) |
-| ⏱️ **[WindowsCloseTimer](https://github.com/berksemerci/WindowsCloseTimer)** | Small C# utility for timing a Windows shutdown. | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| 📄 **[We Hate PDF](https://github.com/berksemerci/we-hate-pdf)** | Offline PDF toolbox: merge, split, compress, OCR and convert to Word, Excel or images. No cloud, no sign-up. | [![release](https://img.shields.io/github/v/release/berksemerci/we-hate-pdf?style=flat-square&label=&color=ff513e)](https://github.com/berksemerci/we-hate-pdf/releases/latest) |
+| 🌐 **[NetFix](https://github.com/berksemerci/netfix)** | One-click network repair: flush DNS, renew IP, switch DNS and manage the proxy. Desktop app + CLI in Rust. | [![release](https://img.shields.io/github/v/release/berksemerci/netfix?style=flat-square&label=&color=5B8CFF)](https://github.com/berksemerci/netfix/releases/latest) |
+| ⚽ **[Saha Planı](https://sahaplanionline.vercel.app)** | Browser tactics board for amateur football teams: formations, marking and runs, 7v7 to 11v11. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/sahaplani.online) |
+| ⏱️ **[WindowsCloseTimer](https://github.com/berksemerci/WindowsCloseTimer)** | Lightweight shutdown timer for Windows. | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 
-## 🏗️ Built for real operations
+## 🧩 More work
 
-Production systems I've developed or led for field and business operations, mostly with **C#, ASP.NET, GMap.NET, ESRI, MySQL and PostgreSQL**:
-
-- 🛣️ **Road Identity Information System**: GIS platform for road networks and asset inventory *(Project Manager)*
-- 🏗️ **Daily Manufacturing & Inspection**: construction progress and digital road inspections *(Project Manager)*
-- 🚧 **Guardrail Tender & Progress System**: map-based progress payments and reports *(Developer)*
-- 📍 **Activity Tracking** and 📦 **Warehouse Tracking**: field activity and inventory systems *(Developer)*
-
-## 🎮 Web lab
-
-Small browser games and tools, playable at [berksemerci.com](https://berksemerci.com):
-[Sudoku](https://berksemerci.com/projects/Sudoku/) ·
-[Color Blast](https://berksemerci.com/projects/ColorBlast/) ·
-[Neon Hockey](https://berksemerci.com/projects/NeonHockey/) ·
-[Neon Snake](https://berksemerci.com/projects/Snake/) ·
-[Cuberis](https://berksemerci.com/projects/Cuberis/) ·
-[Dobisko](https://berksemerci.com/projects/Dobisko/) ·
-[Math Adventure](https://berksemerci.com/projects/MathPoly/) ·
-[Colorex](https://berksemerci.com/projects/Colorex/) ·
-[Download Calculator](https://berksemerci.com/projects/DownloadCalculator/)
+| Area | Projects |
+| --- | --- |
+| 🏗️ **Field & business systems**<br/><sub>C# · ASP.NET · GMap.NET · ESRI · MySQL · PostgreSQL</sub> | Road Identity Information System · Daily Manufacturing & Inspection · Guardrail Tender & Progress · Activity Tracking · Warehouse & Consumables Tracking |
+| 🎮 **Browser games & tools**<br/><sub>Play at [berksemerci.com](https://berksemerci.com)</sub> | [Sudoku](https://berksemerci.com/projects/Sudoku/) · [Color Blast](https://berksemerci.com/projects/ColorBlast/) · [Neon Hockey](https://berksemerci.com/projects/NeonHockey/) · [Neon Snake](https://berksemerci.com/projects/Snake/) · [Cuberis](https://berksemerci.com/projects/Cuberis/) · [Dobisko](https://berksemerci.com/projects/Dobisko/) · [Math Adventure](https://berksemerci.com/projects/MathPoly/) · [Colorex](https://berksemerci.com/projects/Colorex/) · [Download Calculator](https://berksemerci.com/projects/DownloadCalculator/) |
 
 ## 🛠️ Tech stack
 
@@ -122,6 +97,7 @@ Small browser games and tools, playable at [berksemerci.com](https://berksemerci
 
 ## 📊 Used languages
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=berksemerci&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a3a3a3&langs_count=8&card_width=420&custom_title=Used%20Languages" alt="Used languages" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-dark.svg" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-light.svg" alt="Languages used across my repositories" width="100%" />
+</picture>
