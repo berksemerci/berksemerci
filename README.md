@@ -48,7 +48,7 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 
 **Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,py,js,ts,java,php,c,cpp,rust&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=cs,py,js,ts,go,rust,java,php,c,cpp&theme=dark" alt="Languages" />
 </p>
 
 **Backend & Frameworks**
