@@ -1,13 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/profile-8bit-bw.png" alt="Berk Semerci, 8-bit avatar" width="110" />
-
-<a href="https://berksemerci.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=A3A3A3&center=true&vCenter=true&width=560&lines=I+turn+technical+complexity+into+working+systems.;10%2B+years+of+software%2C+GIS%2C+agile+and+AI.;Shipping+open-source+desktop+tools.;Building+small+games+for+the+browser." alt="Typing intro" />
-</a>
-
-<br/>
-
 [![Website](https://img.shields.io/badge/berksemerci.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://berksemerci.com)
 [![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@berksemerci.com)
 [![X](https://img.shields.io/badge/@Berk__Semerci-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Berk_Semerci)
