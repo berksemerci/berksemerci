@@ -35,7 +35,7 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 | 🌐 **[NetFix](https://github.com/berksemerci/netfix)** | One-click network repair: flush DNS, renew IP, switch DNS and manage the proxy. Desktop app + CLI in Rust. | [![release](https://img.shields.io/github/v/release/berksemerci/netfix?style=flat-square&label=&color=5B8CFF)](https://github.com/berksemerci/netfix/releases/latest) |
 | ⚽ **[Saha Planı](https://sahaplanionline.vercel.app)** | Browser tactics board for amateur football teams: formations, marking and runs, 7v7 to 11v11. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/sahaplani.online) |
 | 🌰 **[How Many Almonds?](https://howmanyalmonds.com/)** | A not-so-scientific AI water calculator: paste a prompt, estimate its tokens and water footprint, and see how many almonds it is worth. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/how-many-almonds) |
-| ⏱️ **[WindowsCloseTimer](https://github.com/berksemerci/WindowsCloseTimer)** | Lightweight shutdown timer for Windows. | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| ⏻ **[PC Closer](https://github.com/berksemerci/pc-closer-timer)** | Schedule a shutdown, restart or sleep, then forget about it. Native, offline timer with a tray widget. Written in Go. Windows · macOS · Linux. | [![release](https://img.shields.io/github/v/release/berksemerci/pc-closer-timer?style=flat-square&label=&color=7de8c9)](https://github.com/berksemerci/pc-closer-timer/releases/latest) |
 
 ## 🧩 More work
 
