@@ -1,12 +1,11 @@
 <div align="center">
 
+![Profile views](https://hits.sh/github.com/berksemerci.svg?style=for-the-badge&label=Profile%20views&color=0a0a0a&labelColor=0a0a0a&logo=github&logoColor=white)
 [![Website](https://img.shields.io/badge/berksemerci.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://berksemerci.com)
 [![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@berksemerci.com)
 [![X](https://img.shields.io/badge/@Berk__Semerci-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Berk_Semerci)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0a0a0a?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/berksemerci.bsky.social)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/berksemerci)
-
-<img src="https://komarev.com/ghpvc/?username=berksemerci&label=Profile%20views&color=0a0a0a&style=flat-square" alt="Profile views" />
 
 </div>
 
