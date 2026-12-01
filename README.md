@@ -15,7 +15,7 @@
 
 IT specialist in **Istanbul** with **10+ years** of writing code, leading software teams and building with AI. I turn technical complexity into reliable, working systems.
 
-- 💻 **Code:** desktop, web and CLI tools in C#, Python, TypeScript and Rust
+- 💻 **Code:** desktop, web and CLI tools in C#, Python, TypeScript, Go and Rust
 - 📋 **Lead:** Agile teams, IT infrastructure and digital transformation
 - 🤖 **AI:** machine learning models and AI-assisted development workflows
 
@@ -42,7 +42,7 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 | Area | Projects |
 | --- | --- |
 | 🏗️ **Field & business systems**<br/><sub>C# · ASP.NET · GMap.NET · ESRI · MySQL · PostgreSQL</sub> | Road Identity Information System · Daily Manufacturing & Inspection · Guardrail Tender & Progress · Activity Tracking · Warehouse & Consumables Tracking |
-| 🎮 **Browser games & tools**<br/><sub>Play at [berksemerci.com](https://berksemerci.com)</sub> | [Sudoku](https://berksemerci.com/projects/Sudoku/) · [Color Blast](https://berksemerci.com/projects/ColorBlast/) · [Neon Hockey](https://berksemerci.com/projects/NeonHockey/) · [Neon Snake](https://berksemerci.com/projects/Snake/) · [Cuberis](https://berksemerci.com/projects/Cuberis/) · [Dobisko](https://berksemerci.com/projects/Dobisko/) · [Math Adventure](https://berksemerci.com/projects/MathPoly/) · [Colorex](https://berksemerci.com/projects/Colorex/) · [Download Calculator](https://berksemerci.com/projects/DownloadCalculator/) |
+| 🎮 **Browser games & tools**<br/><sub>Play at [berksemerci.com](https://berksemerci.com)</sub> | [Süper Lig 2026/27](https://berksemerci.com/projects/super-lig/) · [Sudoku](https://berksemerci.com/projects/open-sudoku/) · [Color Blast](https://berksemerci.com/projects/color-blast/) · [Neon Hockey](https://berksemerci.com/projects/neon-hockey/) · [Neon Snake](https://berksemerci.com/projects/digi-snake/) · [Cuberis](https://berksemerci.com/projects/cuberis/) · [Dobisko](https://berksemerci.com/projects/dobisko/) · [Tic-Tac-Toe](https://berksemerci.com/projects/tic-tac-toe/) · [MathPoly](https://berksemerci.com/projects/math-poly/) · [Colorex](https://berksemerci.com/projects/colorex/) · [Download Calculator](https://berksemerci.com/projects/download-calculator/) |
 
 ## 🛠️ Tech stack
 
@@ -51,15 +51,22 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
   <img src="https://skillicons.dev/icons?i=cs,py,js,ts,go,rust,java,php,c,cpp&theme=dark" alt="Languages" />
 </p>
 
-**Backend & Frameworks**
+**Backend & Desktop**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet,django,nodejs,express,laravel&theme=dark" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=dotnet,fastapi,django,nodejs,express,laravel,tauri&theme=dark" alt="Backend and desktop" />
 </p>
+
+![Windows Forms](https://img.shields.io/badge/Windows_Forms-0a0a0a?style=flat-square&logo=dotnet&logoColor=white)
+![Fyne](https://img.shields.io/badge/Fyne-0a0a0a?style=flat-square&logo=go&logoColor=white)
+![egui](https://img.shields.io/badge/egui-0a0a0a?style=flat-square&logo=rust&logoColor=white)
+![pywebview](https://img.shields.io/badge/pywebview-0a0a0a?style=flat-square&logo=python&logoColor=white)
 
 **Frontend**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue,tailwind,jquery&theme=dark" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,vue,tailwind,jquery&theme=dark" alt="Frontend" />
 </p>
+
+![Canvas API](https://img.shields.io/badge/Canvas_API-0a0a0a?style=flat-square&logo=html5&logoColor=white)
 
 **Data & Databases**
 <p align="left">
