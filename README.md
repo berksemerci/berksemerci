@@ -1,6 +1,5 @@
 <div align="center">
 
-![Profile views](https://hits.sh/github.com/berksemerci.svg?style=for-the-badge&label=Profile%20views&color=0a0a0a&labelColor=0a0a0a&logo=github&logoColor=white)
 [![Website](https://img.shields.io/badge/berksemerci.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://berksemerci.com)
 [![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@berksemerci.com)
 [![X](https://img.shields.io/badge/@Berk__Semerci-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Berk_Semerci)
