@@ -96,6 +96,6 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 ## 📊 Used languages
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-light.svg" alt="Languages used across my repositories" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-dark.svg?v=20261211" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-light.svg?v=20261211" alt="Languages used across my repositories" width="100%" />
 </picture>
