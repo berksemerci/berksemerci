@@ -1,0 +1,117 @@
+"""Build a horizontal language bar (light + dark SVG) from a GitHub user's repositories.
+
+Usage: GITHUB_TOKEN=... python scripts/languages.py <username> <out_dir>
+Only language byte totals are written; repository names never appear in the output.
+"""
+import json
+import os
+import sys
+import urllib.request
+from xml.sax.saxutils import escape
+
+USER = sys.argv[1] if len(sys.argv) > 1 else "berksemerci"
+OUT = sys.argv[2] if len(sys.argv) > 2 else "assets"
+TOP = 8
+IGNORE = {"Dockerfile", "Shell", "Hack", "Inno Setup", "PowerShell", "Batchfile", "Makefile", "CMake", "jq", "Procfile"}
+
+# GitHub Linguist colors
+COLORS = {
+    "TypeScript": "#3178c6", "JavaScript": "#f1e05a", "CSS": "#663399", "HTML": "#e34c26",
+    "Python": "#3572A5", "Rust": "#dea584", "C#": "#178600", "PHP": "#4F5D95", "QML": "#44a51c",
+    "Java": "#b07219", "C++": "#f34b7d", "C": "#555555", "Vue": "#41b883", "Julia": "#a270ba",
+    "Go": "#00ADD8", "Kotlin": "#A97BFF", "Swift": "#F05138", "SCSS": "#c6538c", "Slint": "#2379F4", "ArkTS": "#0080ff", "Objective-C": "#438eff",
+}
+OTHER_COLOR = "#8b949e"
+
+THEMES = {
+    "light": {"text": "#1f2328", "muted": "#59636e", "track": "#eff2f5"},
+    "dark": {"text": "#e6edf3", "muted": "#9198a1", "track": "#21262d"},
+}
+
+
+def api(url):
+    req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-languages"})
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    with urllib.request.urlopen(req) as r:
+        return json.load(r)
+
+
+def collect():
+    # /user/repos includes private repos when the token belongs to the user; fall back to public ones.
+    try:
+        me = api("https://api.github.com/user")["login"] if os.environ.get("GITHUB_TOKEN") else None
+    except Exception:
+        me = None
+    base = ("https://api.github.com/user/repos?affiliation=owner&per_page=100"
+            if me == USER else f"https://api.github.com/users/{USER}/repos?per_page=100")
+    totals, page = {}, 1
+    while True:
+        repos = api(f"{base}&page={page}")
+        if not repos:
+            break
+        for repo in repos:
+            if repo.get("fork") or repo.get("archived"):
+                continue
+            # Every repository counts equally, split by its own language shares,
+            # so one repo with large vendored code cannot dominate the bar.
+            langs = {k: v for k, v in api(repo["languages_url"]).items() if k not in IGNORE}
+            repo_total = sum(langs.values())
+            for lang, size in langs.items():
+                totals[lang] = totals.get(lang, 0) + size / repo_total
+        page += 1
+    return totals
+
+
+def build(totals, theme):
+    t = THEMES[theme]
+    total = sum(totals.values()) or 1
+    items = sorted(totals.items(), key=lambda kv: -kv[1])
+    top, rest = items[:TOP], items[TOP:]
+    rows = [(name, size / total * 100, COLORS.get(name, OTHER_COLOR)) for name, size in top]
+    if rest:
+        rows.append(("Other", sum(s for _, s in rest) / total * 100, OTHER_COLOR))
+
+    width, pad, bar_y, bar_h = 840, 2, 8, 14
+    usable = width - 2 * pad
+    font = "font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif\""
+
+    segs, x = [], pad
+    for i, (name, pct, color) in enumerate(rows):
+        w = usable * pct / 100 if i < len(rows) - 1 else width - pad - x
+        segs.append(f'<rect x="{x:.2f}" y="{bar_y}" width="{max(w, 0):.2f}" height="{bar_h}" fill="{color}"><title>{escape(name)} {pct:.1f}%</title></rect>')
+        x += w
+
+    cols, col_w, legend_y, row_h = 5, width / 5, bar_y + bar_h + 30, 26
+    legend = []
+    for i, (name, pct, color) in enumerate(rows):
+        cx = (i % cols) * col_w + pad + 6
+        cy = legend_y + (i // cols) * row_h
+        legend.append(
+            f'<circle cx="{cx:.1f}" cy="{cy - 4}" r="5" fill="{color}"/>'
+            f'<text x="{cx + 12:.1f}" y="{cy}" fill="{t["text"]}" font-size="13" font-weight="600" {font}>{escape(name)}'
+            f'<tspan fill="{t["muted"]}" font-weight="400" dx="6">{pct:.1f}%</tspan></text>'
+        )
+    height = legend_y + ((len(rows) - 1) // cols) * row_h + 10
+
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Languages used across repositories">\n'
+        f'<clipPath id="bar"><rect x="{pad}" y="{bar_y}" width="{usable}" height="{bar_h}" rx="7"/></clipPath>\n'
+        f'<rect x="{pad}" y="{bar_y}" width="{usable}" height="{bar_h}" rx="7" fill="{t["track"]}"/>\n'
+        f'<g clip-path="url(#bar)">{"".join(segs)}</g>\n'
+        f'{"".join(legend)}\n</svg>\n'
+    )
+
+
+def main():
+    totals = collect()
+    os.makedirs(OUT, exist_ok=True)
+    for theme in THEMES:
+        with open(os.path.join(OUT, f"languages-{theme}.svg"), "w", encoding="utf-8") as f:
+            f.write(build(totals, theme))
+    print(", ".join(f"{k}={v}" for k, v in sorted(totals.items(), key=lambda kv: -kv[1])))
+
+
+if __name__ == "__main__":
+    main()
