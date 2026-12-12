@@ -41,8 +41,9 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 
 | Area | Projects |
 | --- | --- |
-| 🏗️ **Field & business systems**<br/><sub>C# · ASP.NET · GMap.NET · ESRI · MySQL · PostgreSQL</sub> | Road Identity Information System · Daily Manufacturing & Inspection · Guardrail Tender & Progress · Activity Tracking · Warehouse & Consumables Tracking |
-| 🎮 **Browser games & tools**<br/><sub>Play at [berksemerci.com](https://berksemerci.com)</sub> | [Süper Lig 2026/27](https://berksemerci.com/projects/super-lig/) · [Sudoku](https://berksemerci.com/projects/open-sudoku/) · [Color Blast](https://berksemerci.com/projects/color-blast/) · [Neon Hockey](https://berksemerci.com/projects/neon-hockey/) · [Neon Snake](https://berksemerci.com/projects/digi-snake/) · [Cuberis](https://berksemerci.com/projects/cuberis/) · [Dobisko](https://berksemerci.com/projects/dobisko/) · [Tic-Tac-Toe](https://berksemerci.com/projects/tic-tac-toe/) · [MathPoly](https://berksemerci.com/projects/math-poly/) · [Colorex](https://berksemerci.com/projects/colorex/) · [Download Calculator](https://berksemerci.com/projects/download-calculator/) |
+| 🏗️ **Projects**<br/><sub>C# · ASP.NET · GMap.NET · ESRI · MySQL · PostgreSQL</sub> | Road Identity Information System · Daily Manufacturing & Inspection · Guardrail Tender & Progress System · Activity Tracking Program · Warehouse & Consumables Tracking |
+| 🧪 **Web Lab**<br/><sub>Browser tools</sub> | [Stand View](https://3d-pitch.berksemerci.com/) <sub>3D stadium seat view</sub> · [Colorex](https://colorex.berksemerci.com/) <sub>color palette studio</sub> |
+| 🎮 **Mini Games**<br/><sub>Play in the browser</sub> | [All-Pix](https://all-pix.berksemerci.com/) · [Color Blast](https://color-blast.berksemerci.com/) · [Cuberis](https://cuberis.berksemerci.com/) · [Digi Snake](https://digi-snake.berksemerci.com/) · [Neon Dobişko](https://dobisko.berksemerci.com/) · [MathPoly](https://math-poly.berksemerci.com/) · [Neon Hockey](https://neon-hockey.berksemerci.com/) · [Open Sudoku](https://open-sudoku.berksemerci.com/) · [Süper Lig 2026/27](https://super-lig.berksemerci.com/) · [X-O-X](https://tic-tac-toe.berksemerci.com/) |
 
 ## 🛠️ Tech stack
 
