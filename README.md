@@ -35,6 +35,8 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 | ⚽ **[Pitch Plan](https://sahaplanionline.vercel.app)** | Browser tactics board for amateur football teams: formations, marking and runs, 7v7 to 11v11. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/sahaplani.online) |
 | 🌰 **[How Many Almonds?](https://howmanyalmonds.com/)** | A not-so-scientific AI water calculator: paste a prompt, estimate its tokens and water footprint, and see how many almonds it is worth. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/how-many-almonds) |
 | 📐 **[Unit Converter](https://unit-converter.berksemerci.com/)** | Browser toolkit with 19 unit categories, 38 calculators and historical exchange rates. Batch conversions, scenario comparisons and CSV export. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/unit-converter) |
+| 🏟️ **[Stand View](https://3d-pitch.berksemerci.com/)** | Interactive 3D Galatasaray fan project: see the view from any seat at Ali Sami Yen Sports Complex, with a stand plan and day, night and ambience modes. | ![Three.js](https://img.shields.io/badge/Three.js-0a0a0a?style=flat-square&logo=threedotjs&logoColor=white) |
+| 🎨 **[Colorex](https://colorex.berksemerci.com/)** | Color studio for designers: convert between HEX, RGB and HSL, explore shades and build harmonious palettes. | ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F7DF1E) |
 | ⏰ **[PC Closer](https://github.com/berksemerci/pc-closer-timer)** | Schedule a shutdown, restart or sleep, then forget about it. Native, offline timer with a tray widget. Written in Go. Windows · macOS · Linux. | [![release](https://img.shields.io/github/v/release/berksemerci/pc-closer-timer?style=flat-square&label=&color=7de8c9)](https://github.com/berksemerci/pc-closer-timer/releases/latest) |
 
 ## 🧩 More work
@@ -42,7 +44,6 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 | Area | Projects |
 | --- | --- |
 | 🏗️ **Projects**<br/><sub>C# · ASP.NET · GMap.NET · ESRI · MySQL · PostgreSQL</sub> | Road Identity Information System · Daily Manufacturing & Inspection · Guardrail Tender & Progress System · Activity Tracking Program · Warehouse & Consumables Tracking |
-| 🧪 **Web Lab**<br/><sub>Browser tools</sub> | [Stand View](https://3d-pitch.berksemerci.com/) <sub>3D stadium seat view</sub> · [Colorex](https://colorex.berksemerci.com/) <sub>color palette studio</sub> |
 | 🎮 **Mini Games**<br/><sub>Play in the browser</sub> | [All-Pix](https://all-pix.berksemerci.com/) · [Color Blast](https://color-blast.berksemerci.com/) · [Cuberis](https://cuberis.berksemerci.com/) · [Digi Snake](https://digi-snake.berksemerci.com/) · [Neon Dobişko](https://dobisko.berksemerci.com/) · [MathPoly](https://math-poly.berksemerci.com/) · [Neon Hockey](https://neon-hockey.berksemerci.com/) · [Open Sudoku](https://open-sudoku.berksemerci.com/) · [Süper Lig 2026/27](https://super-lig.berksemerci.com/) · [X-O-X](https://tic-tac-toe.berksemerci.com/) |
 
 ## 🛠️ Tech stack
