@@ -15,25 +15,15 @@ TILE, STEP, BG, RX = 256, 300, "#242938", 60
 FALLBACK_COLORS = {"openai": "#FFFFFF", "microsoftexcel": "#21A366"}
 
 ROWS = {
-    "languages": [("skill", i) for i in ["rust", "ts", "js", "py", "go", "cs", "java", "html", "css"]],
-    "desktop": [
-        ("skill", "tauri"), ("si", "slint"), ("text", "Dioxus", "#E96020"), ("text", "Fyne", "#2B8FDE"),
-        ("text", "py|webview", "#FFD43B"), ("text", "Py|Installer", "#7FB2E5"), ("text", "Win|Forms", "#8A6BFF"),
-    ],
-    "web": [("skill", i) for i in ["astro", "react", "nextjs", "vite", "tailwind", "threejs"]] + [
-        ("text", "React|Native", "#61DAFB"), ("si", "expo"), ("si", "framer"), ("si", "i18next"), ("text", "Canvas|API", "#E34F26"),
-    ],
-    "backend": [("skill", i) for i in ["nodejs", "express", "fastapi", "sqlite", "docker", "cloudflare", "vercel"]],
+    "languages": [("skill", i) for i in ["rust", "ts", "js", "py", "go", "cs"]],
+    "frameworks": [("skill", "tauri"), ("text", "Dioxus", "#E96020"), ("text", "Fyne", "#2B8FDE")]
+    + [("skill", i) for i in ["astro", "react", "nextjs", "vite", "tailwind", "threejs"]],
+    "backend": [("skill", i) for i in ["nodejs", "fastapi", "sqlite", "docker", "cloudflare", "vercel", "git", "github", "githubactions"]],
     "ai": [
-        ("si", "huggingface"), ("text", "Candle", "#FFB000"), ("text", "llama|.cpp", "#F5F5F5"), ("si", "onnx"),
-        ("text", "MLX", "#F5F5F5"), ("si", "googlegemini"), ("si", "claude"), ("si", "openai", "Codex"),
-    ],
-    "tools": [("skill", i) for i in ["git", "github", "githubactions", "vscode", "linux", "windows", "apple"]] + [
-        ("si", "vitest"), ("si", "eslint"), ("si", "ruff"), ("si", "pytest"),
+        ("si", "huggingface"), ("text", "llama|.cpp", "#F5F5F5"), ("si", "onnx"), ("si", "claude"), ("si", "openai", "Codex"),
     ],
     "methods": [
-        ("si", "arcgis", "Esri ArcGIS"), ("si", "googlemaps", "GMap.NET"), ("text", "ISO|27001", "#3DD68C"),
-        ("text", "PMBOK", "#F2A900"), ("text", "Agile|Scrum", "#2BB0ED"), ("si", "microsoftexcel", "Excel"),
+        ("si", "arcgis", "Esri ArcGIS"), ("text", "ISO|27001", "#3DD68C"), ("text", "PMBOK", "#F2A900"), ("text", "Agile|Scrum", "#2BB0ED"),
     ],
 }
 
