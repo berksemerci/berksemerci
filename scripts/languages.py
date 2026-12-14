@@ -11,15 +11,19 @@ from xml.sax.saxutils import escape
 
 USER = sys.argv[1] if len(sys.argv) > 1 else "berksemerci"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "assets"
-TOP = 8
-IGNORE = {"Dockerfile", "Shell", "Hack", "Inno Setup", "PowerShell", "Batchfile", "Makefile", "CMake", "jq", "Procfile"}
+TOP = 9
+# Always shown in the legend, even when their share is below the top languages.
+ALWAYS_SHOW = {"Astro"}
+# The profile repository itself (only this script) is not counted.
+EXCLUDE_REPOS = {USER.lower()}
+IGNORE = {"Dockerfile", "Shell", "Hack", "Inno Setup", "PowerShell", "Batchfile", "Makefile", "CMake", "jq", "Procfile", "Ruby"}
 
 # GitHub Linguist colors
 COLORS = {
     "TypeScript": "#3178c6", "JavaScript": "#f1e05a", "CSS": "#663399", "HTML": "#e34c26",
     "Python": "#3572A5", "Rust": "#dea584", "C#": "#178600", "PHP": "#4F5D95", "QML": "#44a51c",
     "Java": "#b07219", "C++": "#f34b7d", "C": "#555555", "Vue": "#41b883", "Julia": "#a270ba",
-    "Go": "#00ADD8", "Kotlin": "#A97BFF", "Swift": "#F05138", "SCSS": "#c6538c", "Slint": "#2379F4", "ArkTS": "#0080ff", "Objective-C": "#438eff",
+    "Go": "#00ADD8", "Kotlin": "#A97BFF", "Swift": "#F05138", "SCSS": "#c6538c", "Slint": "#2379F4", "ArkTS": "#0080ff", "Objective-C": "#438eff", "Astro": "#ff5a03",
 }
 OTHER_COLOR = "#8b949e"
 
@@ -52,12 +56,14 @@ def collect():
         if not repos:
             break
         for repo in repos:
-            if repo.get("fork") or repo.get("archived"):
+            if repo.get("fork") or repo.get("archived") or repo["name"].lower() in EXCLUDE_REPOS:
                 continue
             # Every repository counts equally, split by its own language shares,
             # so one repo with large vendored code cannot dominate the bar.
             langs = {k: v for k, v in api(repo["languages_url"]).items() if k not in IGNORE}
             repo_total = sum(langs.values())
+            if not repo_total:
+                continue
             for lang, size in langs.items():
                 totals[lang] = totals.get(lang, 0) + size / repo_total
         page += 1
@@ -68,7 +74,12 @@ def build(totals, theme):
     t = THEMES[theme]
     total = sum(totals.values()) or 1
     items = sorted(totals.items(), key=lambda kv: -kv[1])
-    top, rest = items[:TOP], items[TOP:]
+    top = items[:TOP]
+    pinned = [kv for kv in items[TOP:] if kv[0] in ALWAYS_SHOW]
+    if pinned:
+        top = items[:TOP - len(pinned)] + pinned
+    top = sorted(top, key=lambda kv: -kv[1])
+    rest = [kv for kv in items if kv not in top]
     rows = [(name, size / total * 100, COLORS.get(name, OTHER_COLOR)) for name, size in top]
     if rest:
         rows.append(("Other", sum(s for _, s in rest) / total * 100, OTHER_COLOR))
