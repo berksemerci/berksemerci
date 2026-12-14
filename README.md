@@ -52,37 +52,27 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 
 **Languages**
 <p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/languages.svg?v=20261214" alt="Rust, TypeScript, JavaScript, Python, Go, C#, Java, HTML, CSS" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/languages.svg?v=20261214b" alt="Rust, TypeScript, JavaScript, Python, Go, C#" />
 </p>
 
-**Desktop & Native**
+**Frameworks**
 <p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/desktop.svg?v=20261214" alt="Tauri, Slint, Dioxus, Fyne, pywebview, PyInstaller, Windows Forms" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/frameworks.svg?v=20261214b" alt="Tauri, Dioxus, Fyne, Astro, React, Next.js, Vite, Tailwind CSS, Three.js" />
 </p>
 
-**Web & Mobile**
+**Backend & Tools**
 <p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/web.svg?v=20261214" alt="Astro, React, Next.js, Vite, Tailwind CSS, Three.js, React Native, Expo, Framer Motion, i18next, Canvas API" />
-</p>
-
-**Backend & Cloud**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/backend.svg?v=20261214" alt="Node.js, Express, FastAPI, SQLite, Docker, Cloudflare, Vercel" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/backend.svg?v=20261214b" alt="Node.js, FastAPI, SQLite, Docker, Cloudflare, Vercel, Git, GitHub, GitHub Actions" />
 </p>
 
 **AI & Local Models**
 <p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/ai.svg?v=20261214" alt="Hugging Face, Candle, llama.cpp, ONNX, MLX, Gemini API, Claude, Codex" />
-</p>
-
-**Tools & Platforms**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/tools.svg?v=20261214" alt="Git, GitHub, GitHub Actions, VS Code, Linux, Windows, macOS, Vitest, ESLint, Ruff, pytest" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/ai.svg?v=20261214b" alt="Hugging Face, llama.cpp, ONNX, Claude, Codex" />
 </p>
 
 **GIS, Standards & Methods**
 <p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/methods.svg?v=20261214" alt="Esri ArcGIS, GMap.NET, ISO 27001, PMBOK, Agile and Scrum, Excel" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/methods.svg?v=20261214b" alt="Esri ArcGIS, ISO 27001, PMBOK, Agile and Scrum" />
 </p>
 
 ## 📊 Used languages
