@@ -51,47 +51,38 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 
 **Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,ts,js,py,go,cs,java,html,css&theme=dark" alt="Languages" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/languages.svg?v=20261214" alt="Rust, TypeScript, JavaScript, Python, Go, C#, Java, HTML, CSS" />
 </p>
 
 **Desktop & Native**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=tauri&theme=dark" alt="Tauri" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/desktop.svg?v=20261214" alt="Tauri, Slint, Dioxus, Fyne, pywebview, PyInstaller, Windows Forms" />
 </p>
-
-![Dioxus](https://img.shields.io/badge/Dioxus-0a0a0a?style=flat-square&logo=rust&logoColor=white) ![Slint](https://img.shields.io/badge/Slint-0a0a0a?style=flat-square&logo=slint&logoColor=white) ![Fyne](https://img.shields.io/badge/Fyne-0a0a0a?style=flat-square&logo=go&logoColor=white) ![pywebview](https://img.shields.io/badge/pywebview-0a0a0a?style=flat-square&logo=python&logoColor=white) ![PyInstaller](https://img.shields.io/badge/PyInstaller-0a0a0a?style=flat-square&logo=python&logoColor=white) ![Windows Forms](https://img.shields.io/badge/Windows_Forms-0a0a0a?style=flat-square&logo=dotnet&logoColor=white)
 
 **Web & Mobile**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=astro,react,nextjs,vite,tailwind,threejs&theme=dark" alt="Web" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/web.svg?v=20261214" alt="Astro, React, Next.js, Vite, Tailwind CSS, Three.js, React Native, Expo, Framer Motion, i18next, Canvas API" />
 </p>
-
-![React Native](https://img.shields.io/badge/React_Native-0a0a0a?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-0a0a0a?style=flat-square&logo=expo&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0a0a0a?style=flat-square&logo=framer&logoColor=white) ![i18next](https://img.shields.io/badge/i18next-0a0a0a?style=flat-square&logo=i18next&logoColor=white) ![Canvas API](https://img.shields.io/badge/Canvas_API-0a0a0a?style=flat-square&logo=html5&logoColor=white)
 
 **Backend & Cloud**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,sqlite,docker,cloudflare,vercel&theme=dark" alt="Backend and cloud" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/backend.svg?v=20261214" alt="Node.js, Express, FastAPI, SQLite, Docker, Cloudflare, Vercel" />
 </p>
 
 **AI & Local Models**
-<br/>
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-0a0a0a?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Candle](https://img.shields.io/badge/Candle-0a0a0a?style=flat-square&logo=rust&logoColor=white) ![llama.cpp](https://img.shields.io/badge/llama.cpp-0a0a0a?style=flat-square) ![ONNX](https://img.shields.io/badge/ONNX-0a0a0a?style=flat-square&logo=onnx&logoColor=white) ![MLX](https://img.shields.io/badge/MLX-0a0a0a?style=flat-square&logo=apple&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-0a0a0a?style=flat-square&logo=googlegemini&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-0a0a0a?style=flat-square&logo=claude&logoColor=white)  ![Codex](https://img.shields.io/badge/Codex-0a0a0a?style=flat-square&logo=openai&logoColor=white)
+<p align="left">
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/ai.svg?v=20261214" alt="Hugging Face, Candle, llama.cpp, ONNX, MLX, Gemini API, Claude, Codex" />
+</p>
 
 **Tools & Platforms**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,linux,windows,apple&theme=dark" alt="Tools" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/tools.svg?v=20261214" alt="Git, GitHub, GitHub Actions, VS Code, Linux, Windows, macOS, Vitest, ESLint, Ruff, pytest" />
 </p>
 
-![Vitest](https://img.shields.io/badge/Vitest-0a0a0a?style=flat-square&logo=vitest&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-0a0a0a?style=flat-square&logo=eslint&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-0a0a0a?style=flat-square&logo=ruff&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0a0a0a?style=flat-square&logo=pytest&logoColor=white)
-
 **GIS, Standards & Methods**
-<br/>
-![Esri](https://img.shields.io/badge/Esri_ArcGIS-0a0a0a?style=flat-square&logo=arcgis&logoColor=white)
-![GMap.NET](https://img.shields.io/badge/GMap.NET-0a0a0a?style=flat-square&logo=googlemaps&logoColor=white)
-![ISO 27001](https://img.shields.io/badge/ISO_27001-0a0a0a?style=flat-square&logo=letsencrypt&logoColor=white)
-![PMBOK](https://img.shields.io/badge/PMBOK-0a0a0a?style=flat-square&logo=bookstack&logoColor=white)
-![Scrum](https://img.shields.io/badge/Agile_·_Scrum-0a0a0a?style=flat-square&logo=jira&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel_·_SpreadsheetLight-0a0a0a?style=flat-square&logo=microsoftexcel&logoColor=white)
+<p align="left">
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/methods.svg?v=20261214" alt="Esri ArcGIS, GMap.NET, ISO 27001, PMBOK, Agile and Scrum, Excel" />
+</p>
 
 ## 📊 Used languages
 
