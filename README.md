@@ -51,40 +51,38 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 
 **Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,py,js,ts,go,rust,java,php,c,cpp&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,js,py,go,cs,java,html,css&theme=dark" alt="Languages" />
 </p>
 
-**Backend & Desktop**
+**Desktop & Native**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet,fastapi,django,nodejs,express,laravel,tauri&theme=dark" alt="Backend and desktop" />
+  <img src="https://skillicons.dev/icons?i=tauri&theme=dark" alt="Tauri" />
 </p>
 
-![Windows Forms](https://img.shields.io/badge/Windows_Forms-0a0a0a?style=flat-square&logo=dotnet&logoColor=white)
-![Fyne](https://img.shields.io/badge/Fyne-0a0a0a?style=flat-square&logo=go&logoColor=white)
-![egui](https://img.shields.io/badge/egui-0a0a0a?style=flat-square&logo=rust&logoColor=white)
-![pywebview](https://img.shields.io/badge/pywebview-0a0a0a?style=flat-square&logo=python&logoColor=white)
+![Dioxus](https://img.shields.io/badge/Dioxus-0a0a0a?style=flat-square&logo=rust&logoColor=white) ![Slint](https://img.shields.io/badge/Slint-0a0a0a?style=flat-square&logo=slint&logoColor=white) ![Fyne](https://img.shields.io/badge/Fyne-0a0a0a?style=flat-square&logo=go&logoColor=white) ![pywebview](https://img.shields.io/badge/pywebview-0a0a0a?style=flat-square&logo=python&logoColor=white) ![PyInstaller](https://img.shields.io/badge/PyInstaller-0a0a0a?style=flat-square&logo=python&logoColor=white) ![Windows Forms](https://img.shields.io/badge/Windows_Forms-0a0a0a?style=flat-square&logo=dotnet&logoColor=white)
 
-**Frontend**
+**Web & Mobile**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,vue,tailwind,jquery&theme=dark" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=astro,react,nextjs,vite,tailwind,threejs&theme=dark" alt="Web" />
 </p>
 
-![Canvas API](https://img.shields.io/badge/Canvas_API-0a0a0a?style=flat-square&logo=html5&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-0a0a0a?style=flat-square&logo=react&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-0a0a0a?style=flat-square&logo=expo&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0a0a0a?style=flat-square&logo=framer&logoColor=white) ![i18next](https://img.shields.io/badge/i18next-0a0a0a?style=flat-square&logo=i18next&logoColor=white) ![Canvas API](https://img.shields.io/badge/Canvas_API-0a0a0a?style=flat-square&logo=html5&logoColor=white)
 
-**Data & Databases**
+**Backend & Cloud**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&theme=dark" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,sqlite,docker,cloudflare,vercel&theme=dark" alt="Backend and cloud" />
 </p>
 
-**AI & Machine Learning**
+**AI & Local Models**
+<br/>
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0a0a0a?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Candle](https://img.shields.io/badge/Candle-0a0a0a?style=flat-square&logo=rust&logoColor=white) ![llama.cpp](https://img.shields.io/badge/llama.cpp-0a0a0a?style=flat-square) ![ONNX](https://img.shields.io/badge/ONNX-0a0a0a?style=flat-square&logo=onnx&logoColor=white) ![MLX](https://img.shields.io/badge/MLX-0a0a0a?style=flat-square&logo=apple&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-0a0a0a?style=flat-square&logo=googlegemini&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-0a0a0a?style=flat-square&logo=claude&logoColor=white)  ![Codex](https://img.shields.io/badge/Codex-0a0a0a?style=flat-square&logo=openai&logoColor=white)
+
+**Tools & Platforms**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="AI and ML" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,linux,windows,apple&theme=dark" alt="Tools" />
 </p>
 
-**Systems & Tools**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,vscode,visualstudio,vercel&theme=dark" alt="Tools" />
-</p>
+![Vitest](https://img.shields.io/badge/Vitest-0a0a0a?style=flat-square&logo=vitest&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-0a0a0a?style=flat-square&logo=eslint&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-0a0a0a?style=flat-square&logo=ruff&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0a0a0a?style=flat-square&logo=pytest&logoColor=white)
 
 **GIS, Standards & Methods**
 <br/>
@@ -94,12 +92,10 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 ![PMBOK](https://img.shields.io/badge/PMBOK-0a0a0a?style=flat-square&logo=bookstack&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Agile_·_Scrum-0a0a0a?style=flat-square&logo=jira&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel_·_SpreadsheetLight-0a0a0a?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-0a0a0a?style=flat-square&logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-0a0a0a?style=flat-square&logo=openai&logoColor=white)
 
 ## 📊 Used languages
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-dark.svg?v=20261211" />
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-light.svg?v=20261211" alt="Languages used across my repositories" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-dark.svg?v=20261214" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-light.svg?v=20261214" alt="Languages used across my repositories" width="100%" />
 </picture>
