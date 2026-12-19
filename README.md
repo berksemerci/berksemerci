@@ -26,18 +26,6 @@ IT specialist in **Istanbul** with **10+ years** of writing code, leading softwa
 - 🗺️ **GIS**: road networks, asset inventories and field tracking on the map
 - 🤖 **AI & ML**: models with TensorFlow, PyTorch and scikit-learn
 
-## 🌟 Highlights
-
-| Project | What it is | |
-| --- | --- | --- |
-| 📄&nbsp;**[We&nbsp;Hate&nbsp;PDF](https://github.com/berksemerci/we-hate-pdf)** | Offline PDF toolbox: merge, split, compress, OCR and convert to Word, Excel or images. No cloud, no sign-up. | [![release](https://img.shields.io/github/v/release/berksemerci/we-hate-pdf?sort=semver&filter=v*&style=flat-square&label=&color=ff513e)](https://github.com/berksemerci/we-hate-pdf/releases/latest) |
-| 🏟️&nbsp;**[Stand&nbsp;View](https://3d-pitch.berksemerci.com/)** | Interactive 3D Galatasaray fan project: see the view from any seat at Ali Sami Yen Sports Complex, with a stand plan and day, night and ambience modes. | ![Three.js](https://img.shields.io/badge/Three.js-0a0a0a?style=flat-square&logo=threedotjs&logoColor=white) |
-| 🏆&nbsp;**[NotchScore](https://github.com/berksemerci/notch-score)** | Live sports scores in a frosted-glass notch at the top of your screen: football, NBA, EuroLeague, F1 and tennis. No accounts, no API keys, no tracking. Tauri + React. Windows · macOS. | [![release](https://img.shields.io/github/v/release/berksemerci/notch-score?sort=semver&filter=v*&style=flat-square&label=&color=8FD3FE)](https://github.com/berksemerci/notch-score/releases/latest) |
-| ⚽&nbsp;**[Pitch&nbsp;Plan](https://sahaplanionline.vercel.app)** | Browser tactics board for amateur football teams: formations, marking and runs, 7v7 to 11v11. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/sahaplani.online) |
-| 🌰&nbsp;**[How&nbsp;Many&nbsp;Almonds?](https://howmanyalmonds.com/)** | A not-so-scientific AI water calculator: paste a prompt, estimate its tokens and water footprint, and see how many almonds it is worth. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/how-many-almonds) |
-| 📐&nbsp;**[Unit&nbsp;Converter](https://unit-converter.berksemerci.com/)** | Browser toolkit with 19 unit categories, 38 calculators and historical exchange rates. Batch conversions, scenario comparisons and CSV export. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/unit-converter) |
-| 🎨&nbsp;**[Colorex](https://colorex.berksemerci.com/)** | Color studio for designers: convert between HEX, RGB and HSL, explore shades and build harmonious palettes. | ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F7DF1E) |
-
 ## 🪺 NidusByte
 
 Local-first, privacy-focused, open-source desktop apps under the **[NidusByte](https://github.com/NidusByte-Tech)** organization. *Native by Nature. Intelligent by Design.*
@@ -49,6 +37,18 @@ Local-first, privacy-focused, open-source desktop apps under the **[NidusByte](h
 | 📑&nbsp;**[Papirus](https://github.com/NidusByte-Tech/papirus)** | Offline document toolkit: merge, split, compress, convert, OCR, sign and redact PDFs. No sign-up, no cloud, no telemetry. | [![release](https://img.shields.io/github/v/release/NidusByte-Tech/papirus?sort=semver&filter=v*&style=flat-square&label=&color=ff513e)](https://github.com/NidusByte-Tech/papirus/releases/latest) |
 | ⏰&nbsp;**[Imperk](https://github.com/NidusByte-Tech/imperk)** | Schedule a shutdown, restart or sleep after a delay or at a set time. Offline desktop timer in Go. | [![release](https://img.shields.io/github/v/release/NidusByte-Tech/imperk?sort=semver&filter=v*&style=flat-square&label=&color=7de8c9)](https://github.com/NidusByte-Tech/imperk/releases/latest) |
 | 🎬&nbsp;**[Yontu](https://github.com/NidusByte-Tech/yontu)** | Offline video converter and compressor: convert between MP4, MKV, WebM, MOV, AVI and more, or re-encode to shrink files. Desktop app + CLI in Rust. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/NidusByte-Tech/yontu) |
+
+## 🌟 Highlights
+
+| Project | What it is | |
+| --- | --- | --- |
+| 📄&nbsp;**[We&nbsp;Hate&nbsp;PDF](https://github.com/berksemerci/we-hate-pdf)** | Offline PDF toolbox: merge, split, compress, OCR and convert to Word, Excel or images. No cloud, no sign-up. | [![release](https://img.shields.io/github/v/release/berksemerci/we-hate-pdf?sort=semver&filter=v*&style=flat-square&label=&color=ff513e)](https://github.com/berksemerci/we-hate-pdf/releases/latest) |
+| 🏟️&nbsp;**[Stand&nbsp;View](https://3d-pitch.berksemerci.com/)** | Interactive 3D Galatasaray fan project: see the view from any seat at Ali Sami Yen Sports Complex, with a stand plan and day, night and ambience modes. | ![Three.js](https://img.shields.io/badge/Three.js-0a0a0a?style=flat-square&logo=threedotjs&logoColor=white) |
+| 🏆&nbsp;**[NotchScore](https://github.com/berksemerci/notch-score)** | Live sports scores in a frosted-glass notch at the top of your screen: football, NBA, EuroLeague, F1 and tennis. No accounts, no API keys, no tracking. Tauri + React. Windows · macOS. | [![release](https://img.shields.io/github/v/release/berksemerci/notch-score?sort=semver&filter=v*&style=flat-square&label=&color=8FD3FE)](https://github.com/berksemerci/notch-score/releases/latest) |
+| ⚽&nbsp;**[Pitch&nbsp;Plan](https://sahaplanionline.vercel.app)** | Browser tactics board for amateur football teams: formations, marking and runs, 7v7 to 11v11. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/sahaplani.online) |
+| 🌰&nbsp;**[How&nbsp;Many&nbsp;Almonds?](https://howmanyalmonds.com/)** | A not-so-scientific AI water calculator: paste a prompt, estimate its tokens and water footprint, and see how many almonds it is worth. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/how-many-almonds) |
+| 📐&nbsp;**[Unit&nbsp;Converter](https://unit-converter.berksemerci.com/)** | Browser toolkit with 19 unit categories, 38 calculators and historical exchange rates. Batch conversions, scenario comparisons and CSV export. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/unit-converter) |
+| 🎨&nbsp;**[Colorex](https://colorex.berksemerci.com/)** | Color studio for designers: convert between HEX, RGB and HSL, explore shades and build harmonious palettes. | ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F7DF1E) |
 
 ## 🧩 More work
 
