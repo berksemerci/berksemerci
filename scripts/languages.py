@@ -16,6 +16,11 @@ TOP = 9
 ALWAYS_SHOW = {"Astro"}
 # The profile repository itself (only this script) is not counted.
 EXCLUDE_REPOS = {USER.lower()}
+# Organizations whose repositories count as my own work.
+ORGS = ["NidusByte-Tech"]
+# Real code size counts, but one repository adds at most this many bytes,
+# so a single very large project cannot take over the whole bar.
+REPO_CAP = 2_000_000
 IGNORE = {"Dockerfile", "Shell", "Hack", "Inno Setup", "PowerShell", "Batchfile", "Makefile", "CMake", "jq", "Procfile", "Ruby"}
 
 # GitHub Linguist colors
@@ -42,31 +47,40 @@ def api(url):
         return json.load(r)
 
 
+def repos_of(base):
+    page = 1
+    while True:
+        batch = api(f"{base}&page={page}")
+        if not batch:
+            return
+        yield from batch
+        page += 1
+
+
 def collect():
     # /user/repos includes private repos when the token belongs to the user; fall back to public ones.
     try:
         me = api("https://api.github.com/user")["login"] if os.environ.get("GITHUB_TOKEN") else None
     except Exception:
         me = None
-    base = ("https://api.github.com/user/repos?affiliation=owner&per_page=100"
-            if me == USER else f"https://api.github.com/users/{USER}/repos?per_page=100")
-    totals, page = {}, 1
-    while True:
-        repos = api(f"{base}&page={page}")
-        if not repos:
-            break
-        for repo in repos:
-            if repo.get("fork") or repo.get("archived") or repo["name"].lower() in EXCLUDE_REPOS:
+    sources = ["https://api.github.com/user/repos?affiliation=owner&per_page=100"
+               if me == USER else f"https://api.github.com/users/{USER}/repos?per_page=100"]
+    sources += [f"https://api.github.com/orgs/{org}/repos?type=all&per_page=100" for org in ORGS]
+    totals, seen = {}, set()
+    for base in sources:
+        for repo in repos_of(base):
+            if repo.get("fork") or repo.get("archived") or repo["full_name"] in seen:
                 continue
-            # Every repository counts equally, split by its own language shares,
-            # so one repo with large vendored code cannot dominate the bar.
+            if repo["name"].lower() in EXCLUDE_REPOS or repo["name"] == ".github":
+                continue
+            seen.add(repo["full_name"])
             langs = {k: v for k, v in api(repo["languages_url"]).items() if k not in IGNORE}
             repo_total = sum(langs.values())
             if not repo_total:
                 continue
+            weight = min(repo_total, REPO_CAP) / repo_total
             for lang, size in langs.items():
-                totals[lang] = totals.get(lang, 0) + size / repo_total
-        page += 1
+                totals[lang] = totals.get(lang, 0) + size * weight
     return totals
 
 
