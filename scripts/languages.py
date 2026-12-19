@@ -38,19 +38,19 @@ THEMES = {
 }
 
 
-def api(url):
+def api(url, auth=True):
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-languages"})
     token = os.environ.get("GITHUB_TOKEN")
-    if token:
+    if token and auth:
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req) as r:
         return json.load(r)
 
 
-def repos_of(base):
+def repos_of(base, auth=True):
     page = 1
     while True:
-        batch = api(f"{base}&page={page}")
+        batch = api(f"{base}&page={page}", auth)
         if not batch:
             return
         yield from batch
@@ -63,18 +63,20 @@ def collect():
         me = api("https://api.github.com/user")["login"] if os.environ.get("GITHUB_TOKEN") else None
     except Exception:
         me = None
-    sources = ["https://api.github.com/user/repos?affiliation=owner&per_page=100"
-               if me == USER else f"https://api.github.com/users/{USER}/repos?per_page=100"]
-    sources += [f"https://api.github.com/orgs/{org}/repos?type=all&per_page=100" for org in ORGS]
+    sources = [("https://api.github.com/user/repos?affiliation=owner&per_page=100"
+                if me == USER else f"https://api.github.com/users/{USER}/repos?per_page=100", True)]
+    # The profile token is scoped to the user's own repos; organization repos are read
+    # without it, so only their public repositories are counted.
+    sources += [(f"https://api.github.com/orgs/{org}/repos?type=public&per_page=100", False) for org in ORGS]
     totals, seen = {}, set()
-    for base in sources:
-        for repo in repos_of(base):
+    for base, auth in sources:
+        for repo in repos_of(base, auth):
             if repo.get("fork") or repo.get("archived") or repo["full_name"] in seen:
                 continue
             if repo["name"].lower() in EXCLUDE_REPOS or repo["name"] == ".github":
                 continue
             seen.add(repo["full_name"])
-            langs = {k: v for k, v in api(repo["languages_url"]).items() if k not in IGNORE}
+            langs = {k: v for k, v in api(repo["languages_url"], auth).items() if k not in IGNORE}
             repo_total = sum(langs.values())
             if not repo_total:
                 continue
