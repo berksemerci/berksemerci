@@ -87,6 +87,6 @@ Local-first, privacy-focused, open-source desktop apps under the **[NidusByte](h
 ## 📊 Used languages
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-dark.svg?v=20261214" />
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-light.svg?v=20261214" alt="Languages used across my repositories" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-dark.svg?v=20261219" />
+  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-light.svg?v=20261219" alt="Languages used across my repositories" width="100%" />
 </picture>
