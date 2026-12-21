@@ -33,15 +33,17 @@ COLORS = {
 OTHER_COLOR = "#8b949e"
 
 THEMES = {
-    "light": {"text": "#1f2328", "muted": "#59636e", "track": "#eff2f5"},
-    "dark": {"text": "#e6edf3", "muted": "#9198a1", "track": "#21262d"},
+    "light": {"text": "#1b2330", "muted": "#556274", "faint": "#8492a6", "card": "#f6f8fb", "border": "#d5dce6"},
+    "dark": {"text": "#e6edf3", "muted": "#8b98a9", "faint": "#5d6b7e", "card": "#0e1420", "border": "#263042"},
 }
 
 
 def api(url, auth=True):
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-languages"})
-    token = os.environ.get("GITHUB_TOKEN")
-    if token and auth:
+    # auth=False is for organization repos: the profile token cannot read them, so the
+    # workflow's own token (PUBLIC_TOKEN) is used instead of an anonymous, rate-limited call.
+    token = os.environ.get("GITHUB_TOKEN") if auth else os.environ.get("PUBLIC_TOKEN")
+    if token:
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req) as r:
         return json.load(r)
@@ -66,7 +68,7 @@ def collect():
     sources = [("https://api.github.com/user/repos?affiliation=owner&per_page=100"
                 if me == USER else f"https://api.github.com/users/{USER}/repos?per_page=100", True)]
     # The profile token is scoped to the user's own repos; organization repos are read
-    # without it, so only their public repositories are counted.
+    # with the public token, so only their public repositories are counted.
     sources += [(f"https://api.github.com/orgs/{org}/repos?type=public&per_page=100", False) for org in ORGS]
     totals, seen = {}, set()
     for base, auth in sources:
@@ -100,34 +102,40 @@ def build(totals, theme):
     if rest:
         rows.append(("Other", sum(s for _, s in rest) / total * 100, OTHER_COLOR))
 
-    width, pad, bar_y, bar_h = 840, 2, 8, 14
+    width, pad, bar_y, bar_h, gap = 846, 24, 26, 14, 3
     usable = width - 2 * pad
     font = "font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif\""
 
+    # Segments are separated by a small gap; slices too thin to show still get one pixel.
+    free = usable - gap * (len(rows) - 1)
     segs, x = [], pad
     for i, (name, pct, color) in enumerate(rows):
-        w = usable * pct / 100 if i < len(rows) - 1 else width - pad - x
-        segs.append(f'<rect x="{x:.2f}" y="{bar_y}" width="{max(w, 0):.2f}" height="{bar_h}" fill="{color}"><title>{escape(name)} {pct:.1f}%</title></rect>')
-        x += w
+        w = max(free * pct / 100, 1) if i < len(rows) - 1 else max(width - pad - x, 1)
+        segs.append(f'<rect x="{x:.2f}" y="{bar_y}" width="{w:.2f}" height="{bar_h}" rx="3" fill="{color}"><title>{escape(name)} {pct:.1f}%</title></rect>')
+        x += w + gap
 
-    cols, col_w, legend_y, row_h = 5, width / 5, bar_y + bar_h + 30, 26
+    cols, legend_y, row_h = 5, bar_y + bar_h + 36, 28
+    col_w = usable / cols
     legend = []
     for i, (name, pct, color) in enumerate(rows):
-        cx = (i % cols) * col_w + pad + 6
+        cx = pad + (i % cols) * col_w + 6
         cy = legend_y + (i // cols) * row_h
         legend.append(
-            f'<circle cx="{cx:.1f}" cy="{cy - 4}" r="5" fill="{color}"/>'
-            f'<text x="{cx + 12:.1f}" y="{cy}" fill="{t["text"]}" font-size="13" font-weight="600" {font}>{escape(name)}'
-            f'<tspan fill="{t["muted"]}" font-weight="400" dx="6">{pct:.1f}%</tspan></text>'
+            f'<circle cx="{cx:.1f}" cy="{cy - 4.5}" r="5.5" fill="{color}"/>'
+            f'<text x="{cx + 13:.1f}" y="{cy}" fill="{t["text"]}" font-size="13.5" font-weight="600" {font}>{escape(name)}'
+            f'<tspan fill="{t["muted"]}" font-weight="400" dx="7">{pct:.1f}%</tspan></text>'
         )
-    height = legend_y + ((len(rows) - 1) // cols) * row_h + 10
+    note_y = legend_y + ((len(rows) - 1) // cols) * row_h + 30
+    height = note_y + 20
 
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Languages used across repositories">\n'
+        f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="{t["card"]}" stroke="{t["border"]}"/>\n'
         f'<clipPath id="bar"><rect x="{pad}" y="{bar_y}" width="{usable}" height="{bar_h}" rx="7"/></clipPath>\n'
-        f'<rect x="{pad}" y="{bar_y}" width="{usable}" height="{bar_h}" rx="7" fill="{t["track"]}"/>\n'
         f'<g clip-path="url(#bar)">{"".join(segs)}</g>\n'
-        f'{"".join(legend)}\n</svg>\n'
+        f'{"".join(legend)}\n'
+        f'<text x="{pad}" y="{note_y}" fill="{t["faint"]}" font-size="11.5" {font}>'
+        f'Weighted by code size across my own and NidusByte repositories, private ones included.</text>\n</svg>\n'
     )
 
 

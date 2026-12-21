@@ -1,6 +1,6 @@
-"""Build the Tech stack icon rows as SVGs that all share the skillicons.dev tile style.
+"""Build the Tech stack panel (light + dark SVG): labelled icon tiles in the skillicons.dev style.
 
-Usage: python scripts/stack.py [out_dir]
+Usage: python scripts/stack.py [assets_dir]
 Each item is either a skillicons id ("skill"), a Simple Icons slug drawn in its brand
 colour on the same dark tile ("si"), or a lettered tile for tools that have no logo ("text").
 """
@@ -10,9 +10,21 @@ import sys
 import urllib.request
 from xml.sax.saxutils import escape
 
-OUT = sys.argv[1] if len(sys.argv) > 1 else "assets/stack"
+OUT = sys.argv[1] if len(sys.argv) > 1 else "assets"
 TILE, STEP, BG, RX = 256, 300, "#242938", 60
 FALLBACK_COLORS = {"openai": "#FFFFFF", "microsoftexcel": "#21A366"}
+FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
+THEMES = {
+    "dark": dict(card="#0e1420", border="#263042", text="#e6edf3", muted="#8b98a9", teal="#30d5c8"),
+    "light": dict(card="#f6f8fb", border="#d5dce6", text="#1b2330", muted="#556274", teal="#0b9c90"),
+}
+TITLES = {"languages": "Languages", "frameworks": "Frameworks", "backend": "Backend & Tools",
+          "ai": "AI & Local Models", "methods": "GIS, Standards & Methods"}
+NAMES = {"rust": "Rust", "ts": "TypeScript", "js": "JavaScript", "py": "Python", "go": "Go", "cs": "C#",
+         "tauri": "Tauri", "astro": "Astro", "react": "React", "nextjs": "Next.js", "vite": "Vite",
+         "tailwind": "Tailwind", "threejs": "Three.js", "nodejs": "Node.js", "fastapi": "FastAPI",
+         "sqlite": "SQLite", "docker": "Docker", "cloudflare": "Cloudflare", "vercel": "Vercel", "git": "Git",
+         "github": "GitHub", "githubactions": "Actions"}
 
 ROWS = {
     "languages": [("skill", i) for i in ["rust", "ts", "js", "py", "go", "cs"]],
@@ -79,33 +91,63 @@ def text_tile(text, color):
     return body, text.replace("|", " ").replace(" .", ".")
 
 
-def build_row(items):
-    tiles, names = [], []
-    for item in items:
-        kind = item[0]
-        if kind == "skill":
-            body, name = skill_tile(item[1])
-        elif kind == "si":
-            body, name = si_tile(item[1], item[2] if len(item) > 2 else None)
-        else:
-            body, name = text_tile(item[1], item[2])
-        tiles.append(body)
-        names.append(name)
-    width = len(tiles) * STEP - (STEP - TILE)
-    groups = "".join(f'<g transform="translate({i * STEP}, 0)">{t}</g>' for i, t in enumerate(tiles))
-    svg = (f'<svg width="{width * 48 / TILE:g}" height="48" viewBox="0 0 {width} {TILE}" fill="none" '
-           f'xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{escape(", ".join(names))}">'
-           f'<title>{escape(", ".join(names))}</title>{groups}</svg>\n')
-    return svg, names
+def unique_ids(body, prefix):
+    """Tiles are inlined into one SVG, so their internal ids must not collide."""
+    ids = set(re.findall(r'\bid="([^"]+)"', body))
+    for i in ids:
+        body = re.sub(rf'\bid="{re.escape(i)}"', f'id="{prefix}{i}"', body)
+        body = body.replace(f"url(#{i})", f"url(#{prefix}{i})").replace(f'href="#{i}"', f'href="#{prefix}{i}"')
+    return body
+
+
+def load_rows():
+    rows = []
+    for key, items in ROWS.items():
+        tiles = []
+        for n, item in enumerate(items):
+            if item[0] == "skill":
+                body, name = skill_tile(item[1])
+                name = NAMES.get(name, name)
+            elif item[0] == "si":
+                body, name = si_tile(item[1], item[2] if len(item) > 2 else None)
+            else:
+                body, name = text_tile(item[1], item[2])
+            tiles.append((unique_ids(body, f"{key}{n}-"), name))
+        rows.append((TITLES[key], tiles))
+    return rows
+
+
+def build_panel(rows, theme):
+    t = THEMES[theme]
+    width, row_h, size, step, left = 846, 88, 44, 66, 236
+    height = row_h * len(rows)
+    out = [f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="{t["card"]}" '
+           f'stroke="{t["border"]}"/>']
+    for r, (title, tiles) in enumerate(rows):
+        y = r * row_h
+        if r:
+            out.append(f'<line x1="22" y1="{y}" x2="{width - 22}" y2="{y}" stroke="{t["border"]}"/>')
+        out.append(f'<rect x="22" y="{y + 32}" width="3" height="24" rx="1.5" fill="{t["teal"]}"/>'
+                   f'<text x="36" y="{y + 49}" font-family="{FONT}" font-size="14" font-weight="650" '
+                   f'fill="{t["text"]}">{escape(title)}</text>')
+        for i, (body, name) in enumerate(tiles):
+            x = left + i * step
+            out.append(f'<g transform="translate({x} {y + 13}) scale({size / TILE:.5f})">{body}</g>'
+                       f'<text x="{x + size / 2}" y="{y + 73}" text-anchor="middle" font-family="{FONT}" '
+                       f'font-size="10.5" fill="{t["muted"]}">{escape(name)}</text>')
+    label = ". ".join(f"{title}: {', '.join(n for _, n in tiles)}" for title, tiles in rows)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" '
+            f'role="img" aria-label="{escape(label)}">\n<title>{escape(label)}</title>\n' + "\n".join(out) + "\n</svg>\n")
 
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    for row, items in ROWS.items():
-        svg, names = build_row(items)
-        with open(os.path.join(OUT, f"{row}.svg"), "w", encoding="utf-8") as f:
-            f.write(svg)
-        print(f"{row}: {', '.join(names)}")
+    rows = load_rows()
+    for theme in THEMES:
+        with open(os.path.join(OUT, f"stack-{theme}.svg"), "w", encoding="utf-8") as f:
+            f.write(build_panel(rows, theme))
+    for title, tiles in rows:
+        print(f"{title}: {', '.join(n for _, n in tiles)}")
 
 
 if __name__ == "__main__":

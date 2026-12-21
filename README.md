@@ -1,92 +1,77 @@
 <div align="center">
 
-[![Website](https://img.shields.io/badge/berksemerci.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://berksemerci.com)
-[![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@berksemerci.com)
-[![X](https://img.shields.io/badge/@Berk__Semerci-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Berk_Semerci)
-[![Bluesky](https://img.shields.io/badge/Bluesky-0a0a0a?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/berksemerci.bsky.social)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/berksemerci)
+<a href="https://berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" alt="Berk Semerci, IT specialist in Istanbul. I turn technical complexity into reliable, working systems." width="100%" /></picture></a>
+
+<p>
+<a href="https://berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/website-dark.svg" /><img src="assets/links/website-light.svg" alt="Website: berksemerci.com" height="40" /></picture></a><a href="mailto:contact@berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg" /><img src="assets/links/email-light.svg" alt="Email" height="40" /></picture></a><a href="https://x.com/Berk_Semerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/x-dark.svg" /><img src="assets/links/x-light.svg" alt="X: @Berk_Semerci" height="40" /></picture></a><a href="https://bsky.app/profile/berksemerci.bsky.social"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/bluesky-dark.svg" /><img src="assets/links/bluesky-light.svg" alt="Bluesky" height="40" /></picture></a><a href="https://buymeacoffee.com/berksemerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/coffee-dark.svg" /><img src="assets/links/coffee-light.svg" alt="Buy me a coffee" height="40" /></picture></a>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" /><img src="assets/stats-light.svg" alt="10+ years in IT and software, open-source repositories, releases shipped and contributions in the last year" width="100%" /></picture>
 
 </div>
 
----
+## About me
 
-## 👋 About me
+I am an IT specialist based in **Istanbul** with **10+ years** of experience across software development, team leadership and IT infrastructure. I design, build and ship desktop, web and CLI products end to end, and I lead the teams and processes that keep them reliable in production.
 
-IT specialist in **Istanbul** with **10+ years** of writing code, leading software teams and building with AI. I turn technical complexity into reliable, working systems.
+My current focus is local-first, privacy-respecting software and practical AI. Under **[NidusByte](https://github.com/NidusByte-Tech)** I publish open-source desktop apps that run entirely on your own machine: no accounts, no cloud, no telemetry.
 
-- 💻 **Code:** desktop, web and CLI tools in C#, Python, TypeScript, Go and Rust
-- 📋 **Lead:** Agile teams, IT infrastructure and digital transformation
-- 🤖 **AI:** machine learning models and AI-assisted development workflows
+## What I do
 
-## 🚀 What I do
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg" /><img src="assets/focus-light.svg" alt="Software Development, Project Management, IT Infrastructure, AI and Machine Learning, GIS and Open Source" width="100%" /></picture>
 
-- 🏢 **IT Infrastructure**: secure, reliable systems aligned with business goals
-- 📋 **Project Management**: Agile and Scrum delivery, from roadmap to release
-- 💻 **Software Development**: modular desktop and web apps built on OOP principles
-- 🗺️ **GIS**: road networks, asset inventories and field tracking on the map
-- 🤖 **AI & ML**: models with TensorFlow, PyTorch and scikit-learn
-
-## 🪺 NidusByte
+## NidusByte
 
 Local-first, privacy-focused, open-source desktop apps under the **[NidusByte](https://github.com/NidusByte-Tech)** organization. *Native by Nature. Intelligent by Design.*
 
-| Project | What it is | |
-| --- | --- | --- |
-| 🧠&nbsp;**[Tarkon](https://github.com/NidusByte-Tech/tarkon)** | Discover, install, benchmark and run local AI models from Hugging Face on your own hardware. Zero telemetry, offline mode, desktop app + CLI. | [![release](https://img.shields.io/github/v/release/NidusByte-Tech/tarkon?sort=semver&filter=v*&style=flat-square&label=&color=30D5C8)](https://github.com/NidusByte-Tech/tarkon/releases/latest) |
-| 🌐&nbsp;**[Netalp](https://github.com/NidusByte-Tech/netalp)** | Network repair and management: flush DNS, renew IP, switch DNS, manage the proxy and find the clearest Wi-Fi channel. Desktop app + CLI in Rust. | [![release](https://img.shields.io/github/v/release/NidusByte-Tech/netalp?sort=semver&filter=v*&style=flat-square&label=&color=5B8CFF)](https://github.com/NidusByte-Tech/netalp/releases/latest) |
-| 📑&nbsp;**[Papirus](https://github.com/NidusByte-Tech/papirus)** | Offline document toolkit: merge, split, compress, convert, OCR, sign and redact PDFs. No sign-up, no cloud, no telemetry. | [![release](https://img.shields.io/github/v/release/NidusByte-Tech/papirus?sort=semver&filter=v*&style=flat-square&label=&color=ff513e)](https://github.com/NidusByte-Tech/papirus/releases/latest) |
-| ⏰&nbsp;**[Imperk](https://github.com/NidusByte-Tech/imperk)** | Schedule a shutdown, restart or sleep after a delay or at a set time. Offline desktop timer in Go. | [![release](https://img.shields.io/github/v/release/NidusByte-Tech/imperk?sort=semver&filter=v*&style=flat-square&label=&color=7de8c9)](https://github.com/NidusByte-Tech/imperk/releases/latest) |
-| 🎬&nbsp;**[Yontu](https://github.com/NidusByte-Tech/yontu)** | Offline video converter and compressor: convert between MP4, MKV, WebM, MOV, AVI and more, or re-encode to shrink files. Desktop app + CLI in Rust. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/NidusByte-Tech/yontu) |
-
-## 🌟 Highlights
-
-| Project | What it is | |
-| --- | --- | --- |
-| 📄&nbsp;**[We&nbsp;Hate&nbsp;PDF](https://github.com/berksemerci/we-hate-pdf)** | Offline PDF toolbox: merge, split, compress, OCR and convert to Word, Excel or images. No cloud, no sign-up. | [![release](https://img.shields.io/github/v/release/berksemerci/we-hate-pdf?sort=semver&filter=v*&style=flat-square&label=&color=ff513e)](https://github.com/berksemerci/we-hate-pdf/releases/latest) |
-| 🏟️&nbsp;**[Stand&nbsp;View](https://3d-pitch.berksemerci.com/)** | Interactive 3D Galatasaray fan project: see the view from any seat at Ali Sami Yen Sports Complex, with a stand plan and day, night and ambience modes. | ![Three.js](https://img.shields.io/badge/Three.js-0a0a0a?style=flat-square&logo=threedotjs&logoColor=white) |
-| 🏆&nbsp;**[NotchScore](https://github.com/berksemerci/notch-score)** | Live sports scores in a frosted-glass notch at the top of your screen: football, NBA, EuroLeague, F1 and tennis. No accounts, no API keys, no tracking. Tauri + React. Windows · macOS. | [![release](https://img.shields.io/github/v/release/berksemerci/notch-score?sort=semver&filter=v*&style=flat-square&label=&color=8FD3FE)](https://github.com/berksemerci/notch-score/releases/latest) |
-| ⚽&nbsp;**[Pitch&nbsp;Plan](https://sahaplanionline.vercel.app)** | Browser tactics board for amateur football teams: formations, marking and runs, 7v7 to 11v11. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/sahaplani.online) |
-| 🌰&nbsp;**[How&nbsp;Many&nbsp;Almonds?](https://howmanyalmonds.com/)** | A not-so-scientific AI water calculator: paste a prompt, estimate its tokens and water footprint, and see how many almonds it is worth. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/how-many-almonds) |
-| 📐&nbsp;**[Unit&nbsp;Converter](https://unit-converter.berksemerci.com/)** | Browser toolkit with 19 unit categories, 38 calculators and historical exchange rates. Batch conversions, scenario comparisons and CSV export. | [![source](https://img.shields.io/badge/source-0a0a0a?style=flat-square&logo=github)](https://github.com/berksemerci/unit-converter) |
-| 🎨&nbsp;**[Colorex](https://colorex.berksemerci.com/)** | Color studio for designers: convert between HEX, RGB and HSL, explore shades and build harmonious palettes. | ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F7DF1E) |
-
-## 🧩 More work
-
-| Area | Projects |
-| --- | --- |
-| 🏗️ **Projects**<br/><sub>C# · ASP.NET · GMap.NET · ESRI · MySQL · PostgreSQL</sub> | Road Identity Information System · Daily Manufacturing & Inspection · Guardrail Tender & Progress System · Activity Tracking Program · Warehouse & Consumables Tracking |
-| 🎮 **Mini Games**<br/><sub>Play in the browser</sub> | [All-Pix](https://all-pix.berksemerci.com/) · [Color Blast](https://color-blast.berksemerci.com/) · [Cuberis](https://cuberis.berksemerci.com/) · [Digi Snake](https://digi-snake.berksemerci.com/) · [Neon Dobişko](https://dobisko.berksemerci.com/) · [MathPoly](https://math-poly.berksemerci.com/) · [Neon Hockey](https://neon-hockey.berksemerci.com/) · [Open Sudoku](https://open-sudoku.berksemerci.com/) · [Süper Lig 2026/27](https://super-lig.berksemerci.com/) · [X-O-X](https://tic-tac-toe.berksemerci.com/) |
-
-## 🛠️ Tech stack
-
-**Languages**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/languages.svg?v=20261214b" alt="Rust, TypeScript, JavaScript, Python, Go, C#" />
+<p>
+<a href="https://github.com/NidusByte-Tech/tarkon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tarkon-dark.svg" /><img src="assets/cards/tarkon-light.svg" alt="Tarkon: local AI model manager" width="100%" /></picture></a>
+</p>
+<p>
+<a href="https://github.com/NidusByte-Tech/netalp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/netalp-dark.svg" /><img src="assets/cards/netalp-light.svg" alt="Netalp: network repair toolkit" width="50%" /></picture></a><a href="https://github.com/NidusByte-Tech/papirus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/papirus-dark.svg" /><img src="assets/cards/papirus-light.svg" alt="Papirus: offline document toolkit" width="50%" /></picture></a>
+</p>
+<p>
+<a href="https://github.com/NidusByte-Tech/imperk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/imperk-dark.svg" /><img src="assets/cards/imperk-light.svg" alt="Imperk: shutdown and sleep timer" width="50%" /></picture></a><a href="https://github.com/NidusByte-Tech/yontu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/yontu-dark.svg" /><img src="assets/cards/yontu-light.svg" alt="Yontu: offline video converter" width="50%" /></picture></a>
 </p>
 
-**Frameworks**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/frameworks.svg?v=20261214b" alt="Tauri, Dioxus, Fyne, Astro, React, Next.js, Vite, Tailwind CSS, Three.js" />
+## Highlights
+
+<p>
+<a href="https://github.com/berksemerci/we-hate-pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/we-hate-pdf-dark.svg" /><img src="assets/cards/we-hate-pdf-light.svg" alt="We Hate PDF: offline PDF toolbox" width="100%" /></picture></a>
+</p>
+<p>
+<a href="https://3d-pitch.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stand-view-dark.svg" /><img src="assets/cards/stand-view-light.svg" alt="Stand View: 3D stadium seat view" width="50%" /></picture></a><a href="https://github.com/berksemerci/notch-score"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/notch-score-dark.svg" /><img src="assets/cards/notch-score-light.svg" alt="NotchScore: live scores in a notch" width="50%" /></picture></a>
+</p>
+<p>
+<a href="https://sahaplanionline.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pitch-plan-dark.svg" /><img src="assets/cards/pitch-plan-light.svg" alt="Pitch Plan: football tactics board" width="50%" /></picture></a><a href="https://howmanyalmonds.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/how-many-almonds-dark.svg" /><img src="assets/cards/how-many-almonds-light.svg" alt="How Many Almonds?: AI water calculator" width="50%" /></picture></a>
+</p>
+<p>
+<a href="https://unit-converter.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/unit-converter-dark.svg" /><img src="assets/cards/unit-converter-light.svg" alt="Unit Converter: units and calculators" width="50%" /></picture></a><a href="https://colorex.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/colorex-dark.svg" /><img src="assets/cards/colorex-light.svg" alt="Colorex: color studio" width="50%" /></picture></a>
 </p>
 
-**Backend & Tools**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/backend.svg?v=20261214b" alt="Node.js, FastAPI, SQLite, Docker, Cloudflare, Vercel, Git, GitHub, GitHub Actions" />
+## More work
+
+**Browser mini games** · play instantly, nothing to install
+
+<p>
+<a href="https://all-pix.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/all-pix-dark.svg" /><img src="assets/games/all-pix-light.svg" alt="Play All-Pix" width="20%" /></picture></a><a href="https://color-blast.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/color-blast-dark.svg" /><img src="assets/games/color-blast-light.svg" alt="Play Color Blast" width="20%" /></picture></a><a href="https://cuberis.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/cuberis-dark.svg" /><img src="assets/games/cuberis-light.svg" alt="Play Cuberis" width="20%" /></picture></a><a href="https://digi-snake.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/digi-snake-dark.svg" /><img src="assets/games/digi-snake-light.svg" alt="Play Digi Snake" width="20%" /></picture></a><a href="https://dobisko.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-dobisko-dark.svg" /><img src="assets/games/neon-dobisko-light.svg" alt="Play Neon Dobişko" width="20%" /></picture></a>
+</p>
+<p>
+<a href="https://math-poly.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/mathpoly-dark.svg" /><img src="assets/games/mathpoly-light.svg" alt="Play MathPoly" width="20%" /></picture></a><a href="https://neon-hockey.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-hockey-dark.svg" /><img src="assets/games/neon-hockey-light.svg" alt="Play Neon Hockey" width="20%" /></picture></a><a href="https://open-sudoku.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/open-sudoku-dark.svg" /><img src="assets/games/open-sudoku-light.svg" alt="Play Open Sudoku" width="20%" /></picture></a><a href="https://super-lig.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/super-lig-2026-27-dark.svg" /><img src="assets/games/super-lig-2026-27-light.svg" alt="Play Süper Lig 2026/27" width="20%" /></picture></a><a href="https://tic-tac-toe.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/x-o-x-dark.svg" /><img src="assets/games/x-o-x-light.svg" alt="Play X-O-X" width="20%" /></picture></a>
 </p>
 
-**AI & Local Models**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/ai.svg?v=20261214b" alt="Hugging Face, llama.cpp, ONNX, Claude, Codex" />
-</p>
+**Enterprise field systems** · built for real operations in road construction and maintenance
 
-**GIS, Standards & Methods**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/stack/methods.svg?v=20261214b" alt="Esri ArcGIS, ISO 27001, PMBOK, Agile and Scrum" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-dark.svg" /><img src="assets/field-light.svg" alt="Road Identity Information System, Daily Manufacturing and Inspection, Guardrail Tender and Progress System, Activity Tracking Program, Warehouse and Consumables Tracking" width="100%" /></picture>
 
-## 📊 Used languages
+## Tech stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-dark.svg?v=20261219" />
-  <img src="https://raw.githubusercontent.com/berksemerci/berksemerci/main/assets/languages-light.svg?v=20261219" alt="Languages used across my repositories" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" /><img src="assets/stack-light.svg" alt="Languages: Rust, TypeScript, JavaScript, Python, Go, C#. Frameworks: Tauri, Dioxus, Fyne, Astro, React, Next.js, Vite, Tailwind CSS, Three.js. Backend and tools: Node.js, FastAPI, SQLite, Docker, Cloudflare, Vercel, Git, GitHub, GitHub Actions. AI and local models: Hugging Face, llama.cpp, ONNX, Claude, Codex. GIS, standards and methods: Esri ArcGIS, ISO 27001, PMBOK, Agile and Scrum." width="100%" /></picture>
+
+## Used languages
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" /><img src="assets/languages-light.svg" alt="Languages used across my repositories" width="100%" /></picture>
+
+<div align="center">
+<sub>Versions, stats and the language bar refresh automatically with GitHub Actions.</sub>
+</div>

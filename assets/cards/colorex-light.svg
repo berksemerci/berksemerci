@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="150" viewBox="0 0 423 150" role="img" aria-label="Colorex: Color studio. Convert between HEX, RGB and HSL, explore shades and build harmonious palettes.">
+<title>Colorex: Color studio. Convert between HEX, RGB and HSL, explore shades and build harmonious palettes.</title>
+<g transform="translate(6 0)"><defs><radialGradient id="gcolorex" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 30) scale(229.35000000000002 150)"><stop offset="0" stop-color="#ff6fb1" stop-opacity="0.16"/><stop offset="1" stop-color="#ff6fb1" stop-opacity="0"/></radialGradient><clipPath id="ccolorex"><rect x="0.5" y="0.5" width="416" height="149" rx="14"/></clipPath><clipPath id="icolorex"><rect x="20" y="20" width="44" height="44" rx="11"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="416" height="149" rx="14" fill="#ffffff"/>
+<g clip-path="url(#ccolorex)"><rect width="417" height="150" fill="url(#gcolorex)"/><rect x="0" y="0" width="417" height="2" fill="#ff6fb1" fill-opacity="0.85"/></g>
+<rect x="0.5" y="0.5" width="416" height="149" rx="14" fill="none" stroke="#d5dce6"/>
+<rect x="20" y="20" width="44" height="44" rx="11" fill="#ff6fb1" fill-opacity="0.16" stroke="#ff6fb1" stroke-opacity="0.35"/><text x="42" y="50" text-anchor="middle" font-size="22">🎨</text>
+<text x="78" y="39" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" font-weight="650" fill="#1b2330">Colorex</text><text x="78" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#556274">Color studio</text>
+<rect x="348" y="22" width="49" height="22" rx="11" fill="#ff6fb1" fill-opacity="0.12" stroke="#ff6fb1" stroke-opacity="0.55"/><text x="372.5" y="37" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="600" fill="#1b2330">Live ↗</text>
+<text x="20" y="90" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#1b2330" fill-opacity="0.86">Convert between HEX, RGB and HSL, explore shades and build</text>
+<text x="20" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#1b2330" fill-opacity="0.86">harmonious palettes.</text>
+<circle cx="26" cy="131" r="5" fill="#f1e05a"/><text x="38" y="135" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#556274">JavaScript<tspan fill="#8492a6">  ·  Vanilla JS</tspan></text></g>
+</svg>

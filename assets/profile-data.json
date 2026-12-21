@@ -1,0 +1,32 @@
+{
+  "contributions": 463,
+  "releases": {
+    "total": 55,
+    "versions": {
+      "berksemerci/miningstarterprogram": "v210515.615-beta",
+      "berksemerci/notch-score": "v0.2.0",
+      "berksemerci/we-hate-pdf": "v1.1.4",
+      "nidusbyte-tech/imperk": "v2.0.1",
+      "nidusbyte-tech/netalp": "v0.12.0",
+      "nidusbyte-tech/papirus": "v1.1.0",
+      "nidusbyte-tech/tarkon": "v1.2.5",
+      "nidusbyte-tech/yontu": "v1.1.0"
+    }
+  },
+  "repo_names": [
+    "berksemerci/how-many-almonds",
+    "berksemerci/MiningStarterProgram",
+    "berksemerci/notch-score",
+    "berksemerci/postexia",
+    "berksemerci/saha-plani",
+    "berksemerci/super-lig",
+    "berksemerci/surfinary",
+    "berksemerci/unit-converter",
+    "berksemerci/we-hate-pdf",
+    "NidusByte-Tech/imperk",
+    "NidusByte-Tech/netalp",
+    "NidusByte-Tech/papirus",
+    "NidusByte-Tech/tarkon",
+    "NidusByte-Tech/yontu"
+  ]
+}
