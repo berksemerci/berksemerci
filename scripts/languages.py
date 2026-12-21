@@ -135,7 +135,7 @@ def build(totals, theme):
         f'<g clip-path="url(#bar)">{"".join(segs)}</g>\n'
         f'{"".join(legend)}\n'
         f'<text x="{pad}" y="{note_y}" fill="{t["faint"]}" font-size="11.5" {font}>'
-        f'Weighted by code size across my own and NidusByte repositories, private ones included.</text>\n</svg>\n'
+        f'Weighted by code size across my own repositories, private ones included, and public NidusByte repositories.</text>\n</svg>\n'
     )
 
 

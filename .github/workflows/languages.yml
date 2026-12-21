@@ -2,7 +2,7 @@ name: Update profile assets
 
 on:
   schedule:
-    - cron: "0 4 * * *" # every day 04:00 UTC
+    - cron: "17 */3 * * *" # every 3 hours, off the busy top of the hour
   workflow_dispatch:
 
 permissions:
