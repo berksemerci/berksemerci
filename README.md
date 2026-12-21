@@ -66,30 +66,7 @@ Local-first, privacy-focused, open-source desktop apps under the **[NidusByte](h
 
 ## Tech stack
 
-**Languages**
-<p align="left">
-  <img src="assets/stack/languages.svg" alt="Rust, TypeScript, JavaScript, Python, Go, C#" />
-</p>
-
-**Frameworks**
-<p align="left">
-  <img src="assets/stack/frameworks.svg" alt="Tauri, Dioxus, Fyne, Astro, React, Next.js, Vite, Tailwind CSS, Three.js" />
-</p>
-
-**Backend & Tools**
-<p align="left">
-  <img src="assets/stack/backend.svg" alt="Node.js, FastAPI, SQLite, Docker, Cloudflare, Vercel, Git, GitHub, GitHub Actions" />
-</p>
-
-**AI & Local Models**
-<p align="left">
-  <img src="assets/stack/ai.svg" alt="Hugging Face, llama.cpp, ONNX, Claude, Codex" />
-</p>
-
-**GIS, Standards & Methods**
-<p align="left">
-  <img src="assets/stack/methods.svg" alt="Esri ArcGIS, ISO 27001, PMBOK, Agile and Scrum" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" /><img src="assets/stack-light.svg" alt="Languages: Rust, TypeScript, JavaScript, Python, Go, C#. Frameworks: Tauri, Dioxus, Fyne, Astro, React, Next.js, Vite, Tailwind CSS, Three.js. Backend and tools: Node.js, FastAPI, SQLite, Docker, Cloudflare, Vercel, Git, GitHub, GitHub Actions. AI and local models: Hugging Face, llama.cpp, ONNX, Claude, Codex. GIS, standards and methods: Esri ArcGIS, ISO 27001, PMBOK, Agile and Scrum." width="100%" /></picture>
 
 ## Used languages
 
