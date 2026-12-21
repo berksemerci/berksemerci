@@ -2,11 +2,9 @@
 
 <a href="https://berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" alt="Berk Semerci, IT specialist in Istanbul. I turn technical complexity into reliable, working systems." width="100%" /></picture></a>
 
-[![Website](https://img.shields.io/badge/berksemerci.com-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://berksemerci.com)
-[![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@berksemerci.com)
-[![X](https://img.shields.io/badge/@Berk__Semerci-0a0a0a?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Berk_Semerci)
-[![Bluesky](https://img.shields.io/badge/Bluesky-0a0a0a?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/berksemerci.bsky.social)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/berksemerci)
+<p>
+<a href="https://berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/website-dark.svg" /><img src="assets/links/website-light.svg" alt="Website: berksemerci.com" height="40" /></picture></a><a href="mailto:contact@berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg" /><img src="assets/links/email-light.svg" alt="Email" height="40" /></picture></a><a href="https://x.com/Berk_Semerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/x-dark.svg" /><img src="assets/links/x-light.svg" alt="X: @Berk_Semerci" height="40" /></picture></a><a href="https://bsky.app/profile/berksemerci.bsky.social"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/bluesky-dark.svg" /><img src="assets/links/bluesky-light.svg" alt="Bluesky" height="40" /></picture></a><a href="https://buymeacoffee.com/berksemerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/coffee-dark.svg" /><img src="assets/links/coffee-light.svg" alt="Buy me a coffee" height="40" /></picture></a>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" /><img src="assets/stats-light.svg" alt="10+ years in IT and software, open-source repositories, releases shipped and contributions in the last year" width="100%" /></picture>
 
@@ -14,19 +12,13 @@
 
 ## About me
 
-IT specialist in **Istanbul** with **10+ years** of writing code, leading software teams and building with AI. I turn technical complexity into reliable, working systems.
+I am an IT specialist based in **Istanbul** with **10+ years** of experience across software development, team leadership and IT infrastructure. I design, build and ship desktop, web and CLI products end to end, and I lead the teams and processes that keep them reliable in production.
 
-- 💻 **Code:** desktop, web and CLI tools in C#, Python, TypeScript, Go and Rust
-- 📋 **Lead:** Agile teams, IT infrastructure and digital transformation
-- 🤖 **AI:** machine learning models and AI-assisted development workflows
+My current focus is local-first, privacy-respecting software and practical AI. Under **[NidusByte](https://github.com/NidusByte-Tech)** I publish open-source desktop apps that run entirely on your own machine: no accounts, no cloud, no telemetry.
 
 ## What I do
 
-- 🏢 **IT Infrastructure**: secure, reliable systems aligned with business goals
-- 📋 **Project Management**: Agile and Scrum delivery, from roadmap to release
-- 💻 **Software Development**: modular desktop and web apps built on OOP principles
-- 🗺️ **GIS**: road networks, asset inventories and field tracking on the map
-- 🤖 **AI & ML**: models with TensorFlow, PyTorch and scikit-learn
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg" /><img src="assets/focus-light.svg" alt="Software Development, Project Management, IT Infrastructure, AI and Machine Learning, GIS and Open Source" width="100%" /></picture>
 
 ## NidusByte
 
@@ -59,24 +51,18 @@ Local-first, privacy-focused, open-source desktop apps under the **[NidusByte](h
 
 ## More work
 
-**Browser mini games** · play instantly, no install
+**Browser mini games** · play instantly, nothing to install
 
 <p>
-<a href="https://all-pix.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/all-pix-dark.svg" /><img src="assets/games/all-pix-light.svg" alt="Play All-Pix" height="32" /></picture></a>
-<a href="https://color-blast.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/color-blast-dark.svg" /><img src="assets/games/color-blast-light.svg" alt="Play Color Blast" height="32" /></picture></a>
-<a href="https://cuberis.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/cuberis-dark.svg" /><img src="assets/games/cuberis-light.svg" alt="Play Cuberis" height="32" /></picture></a>
-<a href="https://digi-snake.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/digi-snake-dark.svg" /><img src="assets/games/digi-snake-light.svg" alt="Play Digi Snake" height="32" /></picture></a>
-<a href="https://dobisko.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-dobisko-dark.svg" /><img src="assets/games/neon-dobisko-light.svg" alt="Play Neon Dobişko" height="32" /></picture></a>
-<a href="https://math-poly.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/mathpoly-dark.svg" /><img src="assets/games/mathpoly-light.svg" alt="Play MathPoly" height="32" /></picture></a>
-<a href="https://neon-hockey.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-hockey-dark.svg" /><img src="assets/games/neon-hockey-light.svg" alt="Play Neon Hockey" height="32" /></picture></a>
-<a href="https://open-sudoku.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/open-sudoku-dark.svg" /><img src="assets/games/open-sudoku-light.svg" alt="Play Open Sudoku" height="32" /></picture></a>
-<a href="https://super-lig.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/super-lig-2026-27-dark.svg" /><img src="assets/games/super-lig-2026-27-light.svg" alt="Play Süper Lig 2026/27" height="32" /></picture></a>
-<a href="https://tic-tac-toe.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/x-o-x-dark.svg" /><img src="assets/games/x-o-x-light.svg" alt="Play X-O-X" height="32" /></picture></a>
+<a href="https://all-pix.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/all-pix-dark.svg" /><img src="assets/games/all-pix-light.svg" alt="Play All-Pix" width="20%" /></picture></a><a href="https://color-blast.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/color-blast-dark.svg" /><img src="assets/games/color-blast-light.svg" alt="Play Color Blast" width="20%" /></picture></a><a href="https://cuberis.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/cuberis-dark.svg" /><img src="assets/games/cuberis-light.svg" alt="Play Cuberis" width="20%" /></picture></a><a href="https://digi-snake.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/digi-snake-dark.svg" /><img src="assets/games/digi-snake-light.svg" alt="Play Digi Snake" width="20%" /></picture></a><a href="https://dobisko.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-dobisko-dark.svg" /><img src="assets/games/neon-dobisko-light.svg" alt="Play Neon Dobişko" width="20%" /></picture></a>
+</p>
+<p>
+<a href="https://math-poly.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/mathpoly-dark.svg" /><img src="assets/games/mathpoly-light.svg" alt="Play MathPoly" width="20%" /></picture></a><a href="https://neon-hockey.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-hockey-dark.svg" /><img src="assets/games/neon-hockey-light.svg" alt="Play Neon Hockey" width="20%" /></picture></a><a href="https://open-sudoku.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/open-sudoku-dark.svg" /><img src="assets/games/open-sudoku-light.svg" alt="Play Open Sudoku" width="20%" /></picture></a><a href="https://super-lig.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/super-lig-2026-27-dark.svg" /><img src="assets/games/super-lig-2026-27-light.svg" alt="Play Süper Lig 2026/27" width="20%" /></picture></a><a href="https://tic-tac-toe.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/x-o-x-dark.svg" /><img src="assets/games/x-o-x-light.svg" alt="Play X-O-X" width="20%" /></picture></a>
 </p>
 
-**Field systems built for real operations** · <sub>C# · ASP.NET · GMap.NET · ESRI · MySQL · PostgreSQL</sub>
+**Enterprise field systems** · built for real operations in road construction and maintenance
 
-Road Identity Information System · Daily Manufacturing & Inspection · Guardrail Tender & Progress System · Activity Tracking Program · Warehouse & Consumables Tracking
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-dark.svg" /><img src="assets/field-light.svg" alt="Road Identity Information System, Daily Manufacturing and Inspection, Guardrail Tender and Progress System, Activity Tracking Program, Warehouse and Consumables Tracking" width="100%" /></picture>
 
 ## Tech stack
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the profile hero, stats strip and project cards as light/dark SVGs.
+"""Generate the profile hero, link buttons, stats, focus tiles, project cards and game tiles as light/dark SVGs.
 
 Usage: python scripts/profile.py [assets_dir]
 
@@ -83,16 +83,60 @@ HIGHLIGHTS = [
 ]
 
 GAMES = [
-    ("all-pix", "All-Pix", "#ff6b6b"),
-    ("color-blast", "Color Blast", "#ffb347"),
-    ("cuberis", "Cuberis", "#6ee7b7"),
-    ("digi-snake", "Digi Snake", "#5eead4"),
-    ("neon-dobisko", "Neon Dobişko", "#c084fc"),
-    ("mathpoly", "MathPoly", "#facc15"),
-    ("neon-hockey", "Neon Hockey", "#38bdf8"),
-    ("open-sudoku", "Open Sudoku", "#a3e635"),
-    ("super-lig-2026-27", "Süper Lig 2026/27", "#f87171"),
-    ("x-o-x", "X-O-X", "#fb7185"),
+    ("all-pix", "All-Pix", "Pixel art", "#ff6b6b"),
+    ("color-blast", "Color Blast", "Puzzle", "#ffb347"),
+    ("cuberis", "Cuberis", "Falling blocks", "#6ee7b7"),
+    ("digi-snake", "Digi Snake", "Snake", "#5eead4"),
+    ("neon-dobisko", "Neon Dobişko", "Arcade maze", "#c084fc"),
+    ("mathpoly", "MathPoly", "Math board game", "#facc15"),
+    ("neon-hockey", "Neon Hockey", "Air hockey", "#38bdf8"),
+    ("open-sudoku", "Open Sudoku", "Sudoku", "#a3e635"),
+    ("super-lig-2026-27", "Süper Lig 2026/27", "Season simulator", "#f87171"),
+    ("x-o-x", "X-O-X", "Tic-tac-toe", "#fb7185"),
+]
+
+LINKS = [  # slug, label, icon, primary
+    ("website", "berksemerci.com", "globe", False),
+    ("email", "Email", "mail", False),
+    ("x", "@Berk_Semerci", "si:x", False),
+    ("bluesky", "Bluesky", "si:bluesky", False),
+    ("coffee", "Buy me a coffee", "si:buymeacoffee", True),
+]
+# 24x24 line icons
+LINE = {
+    "globe": "M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.400 5.500 12 3z",
+    "mail": "M4 6h16a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V7a1 1 0 011-1zM3.500 7.500l8.500 6 8.500-6",
+    "code": "M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 5l-3 14",
+    "board": "M4 5h16v14H4zM9.300 5v14M14.700 5v9",
+    "server": "M4 5h16v6H4zM4 13h16v6H4zM7.500 8h.01M7.500 16h.01",
+    "spark": "M11 4l1.900 5.100L18 11l-5.100 1.900L11 18l-1.900-5.100L4 11l5.100-1.900zM18.500 15l.800 2.200 2.200.800-2.200.800-.800 2.200-.800-2.200-2.200-.800 2.200-.800z",
+    "pin": "M12 21s-6.500-5.600-6.500-10.500a6.500 6.500 0 0113 0C18.500 15.400 12 21 12 21zM12 8.200a2.300 2.300 0 100 4.600 2.300 2.300 0 000-4.600z",
+    "box": "M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9",
+}
+FOCUS = [
+    ("code", "Software Development", "Desktop, web and CLI products in Rust, TypeScript, Python, Go and C#, from architecture to release."),
+    ("board", "Project Management", "Agile and Scrum delivery: roadmaps, sprints and releases that land on time."),
+    ("server", "IT Infrastructure", "Secure, reliable systems and digital transformation aligned with business goals."),
+    ("spark", "AI and Machine Learning", "Local model tooling, ML models with TensorFlow, PyTorch and scikit-learn, and AI-assisted workflows."),
+    ("pin", "GIS", "Road networks, asset inventories and field tracking on the map."),
+    ("box", "Open Source", "Local-first, privacy-focused desktop apps published under NidusByte."),
+]
+FIELD = [  # title, role, description, stack
+    ("Road Identity Information System", "Project Manager",
+     "GIS-based web platform for managing road network data, asset inventory and infrastructure attributes across large areas.",
+     "ESRI · ASP.NET · PostgreSQL"),
+    ("Daily Manufacturing & Inspection", "Project Manager",
+     "Web application for monitoring daily construction progress and running digital road inspections and audits.",
+     "ASP.NET · MySQL"),
+    ("Guardrail Tender & Progress System", "Developer",
+     "Desktop application that calculates progress payments for guardrail installations, with map views and automated reports.",
+     "C# · GMap.NET · MySQL"),
+    ("Activity Tracking Program", "Developer",
+     "Tracks operational activities and field work, combining geospatial data with location analytics and activity logs.",
+     "C# · GMap.NET · MySQL"),
+    ("Warehouse & Consumables Tracking", "Developer",
+     "Inventory management for stock levels, material usage and procurement.",
+     "C# · MySQL"),
 ]
 
 GAP = 6  # inner margin of a half-width card; two of them make the gutter
@@ -263,14 +307,99 @@ def card(p, theme, versions, side=None):
     return svg(w + GAP, h, f'<g transform="translate({shift} 0)">' + "\n".join(out) + "</g>", label)
 
 
-def chip(name, color, theme):
+def glyph(icon, x, y, size, color):
+    """A line icon or a Simple Icons brand mark, drawn in a size x size box."""
+    k = size / 24
+    if icon.startswith("si:"):
+        d = re.search(r' d="([^"]+)"', (ICONS / "si" / f"{icon[3:]}.svg").read_text(encoding="utf-8")).group(1)
+        return f'<path transform="translate({x} {y}) scale({k:.4f})" d="{d}" fill="{color}"/>'
+    return (f'<path transform="translate({x} {y}) scale({k:.4f})" d="{LINE[icon]}" fill="none" stroke="{color}" '
+            f'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def link_button(label, icon, primary, theme):
     t = THEMES[theme]
-    w = round(text_width(name, 13, True) + 44)
-    body = (f'<rect x="0.5" y="0.5" width="{w - 1}" height="31" rx="16" fill="{t["card2"]}" stroke="{t["border"]}"/>'
-            f'<path d="M14 10.5 L22 16 L14 21.5 Z" fill="{color}"/>'
-            f'<text x="30" y="20.5" font-family="{FONT}" font-size="13" font-weight="600" fill="{t["text"]}">'
-            f'{escape(name)}</text>')
-    return svg(w, 32, body, f"Play {name}")
+    pad = 4  # outer margin, so buttons can sit side by side without whitespace
+    bw = round(text_width(label, 13.5, True) + 54)
+    fill, stroke, ink = (("#ffdd00", "#e6c700", "#141414") if primary else (t["card2"], t["border"], t["text"]))
+    body = (f'<rect x="{pad + 0.5}" y="0.5" width="{bw - 1}" height="39" rx="10" fill="{fill}" stroke="{stroke}"/>'
+            + glyph(icon, pad + 14, 12, 16, ink if primary else t["teal"])
+            + f'<text x="{pad + 38}" y="25" font-family="{FONT}" font-size="13.5" font-weight="600" fill="{ink}">'
+              f'{escape(label)}</text>')
+    return svg(bw + 2 * pad, 40, body, label)
+
+
+def focus(theme):
+    t = THEMES[theme]
+    w, gap, th = 846, 10, 114
+    tw = (w - 2 * gap) / 3
+    out = []
+    for i, (icon, title, desc) in enumerate(FOCUS):
+        x, y = (i % 3) * (tw + gap), (i // 3) * (th + gap)
+        out.append(f'<rect x="{x + 0.5:.1f}" y="{y + 0.5}" width="{tw - 1:.1f}" height="{th - 1}" rx="12" '
+                   f'fill="{t["card2"]}" stroke="{t["border"]}"/>'
+                   f'<rect x="{x + 16:.1f}" y="{y + 16}" width="34" height="34" rx="9" fill="{t["teal"]}" '
+                   f'fill-opacity="0.13" stroke="{t["teal"]}" stroke-opacity="0.4"/>'
+                   + glyph(icon, round(x + 24, 1), y + 24, 18, t["teal"])
+                   + f'<text x="{x + 62:.1f}" y="{y + 38}" font-family="{FONT}" font-size="14.5" font-weight="650" '
+                     f'fill="{t["text"]}">{escape(title)}</text>')
+        for j, line in enumerate(wrap(desc, 12.5, tw - 34, 3)):
+            out.append(f'<text x="{x + 16:.1f}" y="{y + 70 + j * 17}" font-family="{FONT}" font-size="12.5" '
+                       f'fill="{t["muted"]}">{escape(line)}</text>')
+    return svg(w, 2 * th + gap, "\n".join(out), "What I do: " + " ".join(f"{a}: {b}" for _, a, b in FOCUS))
+
+
+def field(theme):
+    t = THEMES[theme]
+    w, rh, top = 846, 66, 10
+    h = top * 2 + rh * len(FIELD)
+    out = [f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="14" fill="{t["card2"]}" stroke="{t["border"]}"/>']
+    for i, (title, role, desc, stack) in enumerate(FIELD):
+        y = top + i * rh
+        if i:
+            out.append(f'<line x1="20" y1="{y}" x2="{w - 20}" y2="{y}" stroke="{t["border"]}"/>')
+        color = t["blue"] if role == "Project Manager" else t["teal"]
+        tx = 20 + text_width(title, 14.5, True) + 12
+        rw = round(text_width(role, 11) + 18)
+        out.append(f'<text x="20" y="{y + 27}" font-family="{FONT}" font-size="14.5" font-weight="650" '
+                   f'fill="{t["text"]}">{escape(title)}</text>'
+                   f'<rect x="{tx:.0f}" y="{y + 12}" width="{rw}" height="21" rx="10.5" fill="{color}" '
+                   f'fill-opacity="0.12" stroke="{color}" stroke-opacity="0.5"/>'
+                   f'<text x="{tx + rw / 2:.0f}" y="{y + 26.5}" text-anchor="middle" font-family="{FONT}" '
+                   f'font-size="11" font-weight="600" fill="{t["text"]}">{escape(role)}</text>'
+                   f'<text x="{w - 20}" y="{y + 27}" text-anchor="end" font-family="{MONO}" font-size="11" '
+                   f'fill="{t["faint"]}">{escape(stack)}</text>'
+                   f'<text x="20" y="{y + 49}" font-family="{FONT}" font-size="12.5" fill="{t["muted"]}">'
+                   f'{escape(wrap(desc, 12.5, w - 40, 1)[0])}</text>')
+    return svg(w, h, "\n".join(out), "Field systems: " + " ".join(f"{a} ({b}): {c}" for a, b, c, _ in FIELD))
+
+
+def game_tile(slug, name, genre, color, theme):
+    """Mini game tile. A 5x5 symmetric pixel emblem is derived from the slug, so every game gets its own."""
+    t = THEMES[theme]
+    pad, w, h = 3, 163, 96
+    seed = sum((i + 1) * ord(c) for i, c in enumerate(slug))
+    cells = []
+    for r in range(5):
+        for c in range(3):
+            seed = (seed * 1103515245 + 12345) & 0x7FFFFFFF
+            if (seed >> 16) % 5 < 3:
+                cells += [(c, r)] + ([(4 - c, r)] if c < 2 else [])
+    px = "".join(f'<rect x="{pad + w - 48 + c * 7}" y="{14 + r * 7}" width="6" height="6" rx="1.5" fill="{color}" '
+                 f'fill-opacity="{0.95 if theme == "dark" else 0.85}"/>' for c, r in cells)
+    uid = slug.replace("-", "")
+    body = (f'<defs><radialGradient id="g{uid}" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" '
+            f'gradientTransform="translate({pad + w - 30} 30) scale(120 90)"><stop offset="0" stop-color="{color}" '
+            f'stop-opacity="0.22"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></radialGradient></defs>'
+            f'<rect x="{pad + 0.5}" y="0.5" width="{w - 1}" height="{h - 1}" rx="12" fill="{t["card2"]}"/>'
+            f'<rect x="{pad + 0.5}" y="0.5" width="{w - 1}" height="{h - 1}" rx="12" fill="url(#g{uid})" '
+            f'stroke="{t["border"]}"/>' + px +
+            f'<circle cx="{pad + 27}" cy="29" r="13" fill="{color}" fill-opacity="0.16" stroke="{color}" '
+            f'stroke-opacity="0.55"/><path d="M{pad + 23.5} 23 L{pad + 33} 29 L{pad + 23.5} 35 Z" fill="{color}"/>'
+            f'<text x="{pad + 14}" y="66" font-family="{FONT}" font-size="13.5" font-weight="650" fill="{t["text"]}">'
+            f'{escape(name)}</text><text x="{pad + 14}" y="83" font-family="{FONT}" font-size="11.5" '
+            f'fill="{t["muted"]}">{escape(genre)}</text>')
+    return svg(w + 2 * pad, h, body, f"Play {name}: {genre}")
 
 
 def hero(theme):
@@ -376,6 +505,7 @@ def main():
     versions = data.get("releases", {}).get("versions", {})
     (out / "cards").mkdir(parents=True, exist_ok=True)
     (out / "games").mkdir(parents=True, exist_ok=True)
+    (out / "links").mkdir(parents=True, exist_ok=True)
     for theme in THEMES:
         (out / f"hero-{theme}.svg").write_text(hero(theme), encoding="utf-8")
         (out / f"stats-{theme}.svg").write_text(stats(theme, data), encoding="utf-8")
@@ -387,8 +517,12 @@ def main():
                     side = "lr"[halves % 2]
                     halves += 1
                 (out / "cards" / f'{p["slug"]}-{theme}.svg').write_text(card(p, theme, versions, side), encoding="utf-8")
-        for slug, name, color in GAMES:
-            (out / "games" / f"{slug}-{theme}.svg").write_text(chip(name, color, theme), encoding="utf-8")
+        for slug, name, genre, color in GAMES:
+            (out / "games" / f"{slug}-{theme}.svg").write_text(game_tile(slug, name, genre, color, theme), encoding="utf-8")
+        for slug, label, icon, primary in LINKS:
+            (out / "links" / f"{slug}-{theme}.svg").write_text(link_button(label, icon, primary, theme), encoding="utf-8")
+        (out / f"focus-{theme}.svg").write_text(focus(theme), encoding="utf-8")
+        (out / f"field-{theme}.svg").write_text(field(theme), encoding="utf-8")
     print(f'{len(data.get("repo_names", []))} repos, {data.get("releases", {}).get("total")} releases, '
           f'{data.get("contributions")} contributions')
     for p in NIDUS + HIGHLIGHTS:
