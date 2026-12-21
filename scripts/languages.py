@@ -40,8 +40,10 @@ THEMES = {
 
 def api(url, auth=True):
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-languages"})
-    token = os.environ.get("GITHUB_TOKEN")
-    if token and auth:
+    # auth=False is for organization repos: the profile token cannot read them, so the
+    # workflow's own token (PUBLIC_TOKEN) is used instead of an anonymous, rate-limited call.
+    token = os.environ.get("GITHUB_TOKEN") if auth else os.environ.get("PUBLIC_TOKEN")
+    if token:
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req) as r:
         return json.load(r)
@@ -66,7 +68,7 @@ def collect():
     sources = [("https://api.github.com/user/repos?affiliation=owner&per_page=100"
                 if me == USER else f"https://api.github.com/users/{USER}/repos?per_page=100", True)]
     # The profile token is scoped to the user's own repos; organization repos are read
-    # without it, so only their public repositories are counted.
+    # with the public token, so only their public repositories are counted.
     sources += [(f"https://api.github.com/orgs/{org}/repos?type=public&per_page=100", False) for org in ORGS]
     totals, seen = {}, set()
     for base, auth in sources:

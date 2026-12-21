@@ -31,6 +31,7 @@ jobs:
           # A token with read access to your private repos gives the full picture.
           # Without the PROFILE_TOKEN secret the step skips, so the bar never shrinks to public repos only.
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          PUBLIC_TOKEN: ${{ github.token }}
         run: |
           if [ -z "$GITHUB_TOKEN" ]; then echo "PROFILE_TOKEN secret not set, skipping."; exit 0; fi
           python scripts/languages.py "${{ github.repository_owner }}" assets
