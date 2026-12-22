@@ -1,7 +1,7 @@
 {
-  "contributions": 491,
+  "contributions": 506,
   "releases": {
-    "total": 59,
+    "total": 60,
     "versions": {
       "berksemerci/miningstarterprogram": "v210515.615-beta",
       "berksemerci/notch-score": "v0.2.0",
@@ -10,7 +10,7 @@
       "nidusbyte-tech/netalp": "v0.12.0",
       "nidusbyte-tech/papirus": "v1.2.0",
       "nidusbyte-tech/tarkon": "v1.3.0",
-      "nidusbyte-tech/yontu": "v1.2.0"
+      "nidusbyte-tech/yontu": "v1.3.0"
     }
   },
   "repo_names": [
