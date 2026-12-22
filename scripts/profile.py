@@ -62,9 +62,9 @@ HIGHLIGHTS = [
          wide=True,
          desc="Merge, split, organize, compress and OCR PDFs, or convert them to Word, Excel and images. Everything "
               "runs on your own computer: no cloud, no sign-up. Windows, macOS and Linux."),
-    dict(slug="stand-view", name="Stand View", emoji="🏟️", accent="#f5b400", kind="3D stadium seat view",
-         lang="JavaScript", stack="Three.js", pill="Live",
-         desc="Interactive 3D Galatasaray fan project: see the view from any seat, with day, night and ambience modes."),
+    dict(slug="five-million", name="Türkiye in 5M Years", emoji="🌍", accent="#f5b400", kind="Interactive 3D tectonic map",
+         lang="JavaScript", stack="Three.js · Vite", pill="Live",
+         desc="Illustrative tectonic scenario: move through time, pin a place and see where it drifts in 5 million years."),
     dict(slug="notch-score", name="NotchScore", repo=f"{USER}/notch-score", icon="notch-score.png", bleed=True,
          accent="#8fd3fe", kind="Live scores in a notch", lang="TypeScript", stack="Tauri · React", pill="release",
          desc="Football, NBA, EuroLeague, F1 and tennis scores in a frosted-glass notch. No accounts, no tracking."),
@@ -91,7 +91,7 @@ GAMES = [
     ("mathpoly", "MathPoly", "Math board game", "#facc15"),
     ("neon-hockey", "Neon Hockey", "Air hockey", "#38bdf8"),
     ("open-sudoku", "Open Sudoku", "Sudoku", "#a3e635"),
-    ("super-lig-2026-27", "Süper Lig 2026/27", "Season simulator", "#f87171"),
+    ("balloon-pat", "PAT!", "Balloon popping", "#f87171"),
     ("x-o-x", "X-O-X", "Tic-tac-toe", "#fb7185"),
 ]
 
