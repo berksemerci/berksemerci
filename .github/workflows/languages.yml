@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate hero, stats and project cards
+      - name: Generate stats, links and project cards
         env:
           # The built-in token reads public repositories; PROFILE_TOKEN (optional) lets the
           # contribution count include private work. Failed requests fall back to the last values.

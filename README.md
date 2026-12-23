@@ -1,24 +1,18 @@
 <div align="center">
 
-<a href="https://berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" alt="Berk Semerci, IT specialist in Istanbul. I turn technical complexity into reliable, working systems." width="100%" /></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" /><img src="assets/stats-light.svg" alt="10+ years in IT and software, open-source repositories, releases shipped and contributions in the last year" width="100%" /></picture>
 
 <p>
-<a href="https://berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/website-dark.svg" /><img src="assets/links/website-light.svg" alt="Website: berksemerci.com" height="40" /></picture></a><a href="mailto:contact@berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg" /><img src="assets/links/email-light.svg" alt="Email" height="40" /></picture></a><a href="https://x.com/Berk_Semerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/x-dark.svg" /><img src="assets/links/x-light.svg" alt="X: @Berk_Semerci" height="40" /></picture></a><a href="https://bsky.app/profile/berksemerci.bsky.social"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/bluesky-dark.svg" /><img src="assets/links/bluesky-light.svg" alt="Bluesky" height="40" /></picture></a><a href="https://buymeacoffee.com/berksemerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/coffee-dark.svg" /><img src="assets/links/coffee-light.svg" alt="Buy me a coffee" height="40" /></picture></a>
+<a href="https://berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/website-dark.svg" /><img src="assets/links/website-light.svg" alt="Website: berksemerci.com" width="11.95%" /></picture></a><a href="mailto:contact@berksemerci.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg" /><img src="assets/links/email-light.svg" alt="Email" width="10.68%" /></picture></a><a href="https://x.com/Berk_Semerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/x-dark.svg" /><img src="assets/links/x-light.svg" alt="X: @Berk_Semerci" width="7.38%" /></picture></a><a href="https://bsky.app/profile/berksemerci.bsky.social"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/bluesky-dark.svg" /><img src="assets/links/bluesky-light.svg" alt="Bluesky" width="12.34%" /></picture></a><a href="https://mastodon.social/@bberq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mastodon-dark.svg" /><img src="assets/links/mastodon-light.svg" alt="Mastodon: @bberq" width="13.74%" /></picture></a><a href="https://daily.dev/berksemerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/daily-dark.svg" /><img src="assets/links/daily-light.svg" alt="daily.dev" width="13.10%" /></picture></a><a href="https://buymeacoffee.com/berksemerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/coffee-dark.svg" /><img src="assets/links/coffee-light.svg" alt="Buy Me a Coffee" width="18.78%" /></picture></a><a href="https://github.com/sponsors/berksemerci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/sponsors-dark.svg" /><img src="assets/links/sponsors-light.svg" alt="GitHub Sponsors" width="12.00%" /></picture></a>
 </p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" /><img src="assets/stats-light.svg" alt="10+ years in IT and software, open-source repositories, releases shipped and contributions in the last year" width="100%" /></picture>
 
 </div>
 
 ## About me
 
-I am an IT specialist based in **Istanbul** with **10+ years** of experience across software development, team leadership and IT infrastructure. I design, build and ship desktop, web and CLI products end to end, and I lead the teams and processes that keep them reliable in production.
+IT specialist in **Istanbul** with **10+ years** across software development, project management and IT infrastructure. I build desktop, web and CLI products from architecture to release, lead Agile teams that deliver on time, and keep the systems behind them secure and reliable.
 
-My current focus is local-first, privacy-respecting software and practical AI. Under **[NidusByte](https://github.com/NidusByte-Tech)** I publish open-source desktop apps that run entirely on your own machine: no accounts, no cloud, no telemetry.
-
-## What I do
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg" /><img src="assets/focus-light.svg" alt="Software Development, Project Management, IT Infrastructure, AI and Machine Learning, GIS and Open Source" width="100%" /></picture>
+These days I focus on practical AI and local-first software: local model tooling, machine learning and open-source apps that need no account, no cloud and no telemetry.
 
 ## NidusByte
 
@@ -34,35 +28,24 @@ Local-first, privacy-focused, open-source desktop apps under the **[NidusByte](h
 <a href="https://github.com/NidusByte-Tech/imperk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/imperk-dark.svg" /><img src="assets/cards/imperk-light.svg" alt="Imperk: shutdown and sleep timer" width="50%" /></picture></a><a href="https://github.com/NidusByte-Tech/yontu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/yontu-dark.svg" /><img src="assets/cards/yontu-light.svg" alt="Yontu: offline video converter" width="50%" /></picture></a>
 </p>
 
-## Highlights
+## Games
 
 <p>
-<a href="https://github.com/berksemerci/we-hate-pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/we-hate-pdf-dark.svg" /><img src="assets/cards/we-hate-pdf-light.svg" alt="We Hate PDF: offline PDF toolbox" width="100%" /></picture></a>
+<a href="https://cancan-race.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/cancan-race-dark.svg" /><img src="assets/games/cancan-race-light.svg" alt="Play Cancan Race: 3D toy car racing" width="25%" /></picture></a><a href="https://tipi-game.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/tipi-dark.svg" /><img src="assets/games/tipi-light.svg" alt="Play TİPİ: yeti ski survival" width="25%" /></picture></a><a href="https://everest.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/everest-dark.svg" /><img src="assets/games/everest-light.svg" alt="Play Everest: climbing survival" width="25%" /></picture></a><a href="https://curling.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/son-tas-dark.svg" /><img src="assets/games/son-tas-light.svg" alt="Play Son Taş: 3D curling" width="25%" /></picture></a>
 </p>
+
+## Side projects
+
 <p>
-<a href="https://five-million.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/five-million-dark.svg" /><img src="assets/cards/five-million-light.svg" alt="Türkiye in 5 Million Years: interactive 3D tectonic map" width="50%" /></picture></a><a href="https://github.com/berksemerci/notch-score"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/notch-score-dark.svg" /><img src="assets/cards/notch-score-light.svg" alt="NotchScore: live scores in a notch" width="50%" /></picture></a>
-</p>
-<p>
-<a href="https://sahaplanionline.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pitch-plan-dark.svg" /><img src="assets/cards/pitch-plan-light.svg" alt="Pitch Plan: football tactics board" width="50%" /></picture></a><a href="https://howmanyalmonds.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/how-many-almonds-dark.svg" /><img src="assets/cards/how-many-almonds-light.svg" alt="How Many Almonds?: AI water calculator" width="50%" /></picture></a>
-</p>
-<p>
-<a href="https://unit-converter.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/unit-converter-dark.svg" /><img src="assets/cards/unit-converter-light.svg" alt="Unit Converter: units and calculators" width="50%" /></picture></a><a href="https://colorex.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/colorex-dark.svg" /><img src="assets/cards/colorex-light.svg" alt="Colorex: color studio" width="50%" /></picture></a>
+<a href="https://five-million.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/five-million-dark.svg" /><img src="assets/cards/five-million-light.svg" alt="Türkiye in 5 Million Years: 3D tectonic map" width="20.68%" /></picture></a><a href="https://github.com/berksemerci/notch-score"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/notch-score-dark.svg" /><img src="assets/cards/notch-score-light.svg" alt="NotchScore: live scores in a notch" width="14.92%" /></picture></a><a href="https://sahaplanionline.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pitch-plan-dark.svg" /><img src="assets/cards/pitch-plan-light.svg" alt="Pitch Plan: football tactics board" width="13.98%" /></picture></a><a href="https://howmanyalmonds.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/how-many-almonds-dark.svg" /><img src="assets/cards/how-many-almonds-light.svg" alt="How Many Almonds?: AI water calculator" width="21.77%" /></picture></a><a href="https://unit-converter.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/unit-converter-dark.svg" /><img src="assets/cards/unit-converter-light.svg" alt="Unit Converter: units and calculators" width="16.96%" /></picture></a><a href="https://colorex.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/colorex-dark.svg" /><img src="assets/cards/colorex-light.svg" alt="Colorex: color studio" width="11.65%" /></picture></a>
 </p>
 
 ## More work
 
-**Browser mini games** · play instantly, nothing to install
-
 <p>
-<a href="https://all-pix.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/all-pix-dark.svg" /><img src="assets/games/all-pix-light.svg" alt="Play All-Pix" width="20%" /></picture></a><a href="https://color-blast.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/color-blast-dark.svg" /><img src="assets/games/color-blast-light.svg" alt="Play Color Blast" width="20%" /></picture></a><a href="https://cuberis.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/cuberis-dark.svg" /><img src="assets/games/cuberis-light.svg" alt="Play Cuberis" width="20%" /></picture></a><a href="https://digi-snake.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/digi-snake-dark.svg" /><img src="assets/games/digi-snake-light.svg" alt="Play Digi Snake" width="20%" /></picture></a><a href="https://dobisko.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-dobisko-dark.svg" /><img src="assets/games/neon-dobisko-light.svg" alt="Play Neon Dobişko" width="20%" /></picture></a>
-</p>
-<p>
+<a href="https://all-pix.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/all-pix-dark.svg" /><img src="assets/games/all-pix-light.svg" alt="Play All-Pix" width="20%" /></picture></a><a href="https://color-blast.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/color-blast-dark.svg" /><img src="assets/games/color-blast-light.svg" alt="Play Color Blast" width="20%" /></picture></a><a href="https://cuberis.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/cuberis-dark.svg" /><img src="assets/games/cuberis-light.svg" alt="Play Cuberis" width="20%" /></picture></a><a href="https://digi-snake.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/digi-snake-dark.svg" /><img src="assets/games/digi-snake-light.svg" alt="Play Digi Snake" width="20%" /></picture></a><a href="https://dobisko.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-dobisko-dark.svg" /><img src="assets/games/neon-dobisko-light.svg" alt="Play Neon Dobişko" width="20%" /></picture></a><br />
 <a href="https://math-poly.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/mathpoly-dark.svg" /><img src="assets/games/mathpoly-light.svg" alt="Play MathPoly" width="20%" /></picture></a><a href="https://neon-hockey.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/neon-hockey-dark.svg" /><img src="assets/games/neon-hockey-light.svg" alt="Play Neon Hockey" width="20%" /></picture></a><a href="https://open-sudoku.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/open-sudoku-dark.svg" /><img src="assets/games/open-sudoku-light.svg" alt="Play Open Sudoku" width="20%" /></picture></a><a href="https://balloon-pat.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/balloon-pat-dark.svg" /><img src="assets/games/balloon-pat-light.svg" alt="Play PAT!" width="20%" /></picture></a><a href="https://tic-tac-toe.berksemerci.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/games/x-o-x-dark.svg" /><img src="assets/games/x-o-x-light.svg" alt="Play X-O-X" width="20%" /></picture></a>
 </p>
-
-**Enterprise field systems** · built for real operations in road construction and maintenance
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-dark.svg" /><img src="assets/field-light.svg" alt="Road Identity Information System, Daily Manufacturing and Inspection, Guardrail Tender and Progress System, Activity Tracking Program, Warehouse and Consumables Tracking" width="100%" /></picture>
 
 ## Tech stack
 
