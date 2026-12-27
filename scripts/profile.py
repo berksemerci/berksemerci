@@ -65,8 +65,10 @@ SIDE = [  # slug, name, emoji or icon file, color; all in one row
     ("colorex", "Colorex", "🎨", "#ff6fb1"),
 ]
 
-FEATURED = [  # three per row: slug, name, genre, color; the picture is assets/covers/<slug>.jpg (the game's main menu)
+FEATURED = [  # four per row: slug, name, genre, color; the picture is assets/covers/<slug>.jpg (the game's main menu)
     ("cancan-race", "Cancan Race", "3D toy car racing", "#ffae12"),
+    ("moussy", "Moussy", "Cat and mouse chase", "#e0533d"),
+    ("atv-rally", "ATV Rally", "Off-road racing", "#c5d92d"),
     ("okey-native", "Okey Native", "3D Okey and 101 Okey", "#2f9e5b"),
     ("boat-game", "Boat Game", "Realistic sea voyages", "#2f80ed"),
     ("tipi", "Tipi", "Yeti ski survival", "#e5392f"),
@@ -345,8 +347,8 @@ def side_card(i, theme):
 def featured_card(i, theme):
     slug, name, genre, color = FEATURED[i]
     t = THEMES[theme]
-    img, w, dx = slot(i % 3, 3)
-    h, ch, uid = 210, 154, slug.replace("-", "")  # 154 keeps the 16:9 screenshot whole
+    img, w, dx = slot(i % 4, 4)
+    h, ch, uid = 170, 114, slug.replace("-", "")  # 114 keeps the 16:9 screenshot whole
     body = (f'<defs><clipPath id="c{uid}"><rect x="0.5" y="0.5" width="{w - 1:.1f}" height="{h - 1}" rx="13"/></clipPath>'
             f'<radialGradient id="g{uid}" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" '
             f'gradientTransform="translate(20 {h}) scale({w:.1f} 60)"><stop offset="0" stop-color="{color}" '
