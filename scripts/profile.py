@@ -65,7 +65,10 @@ SIDE = [  # slug, name, emoji or icon file, color; all in one row
     ("colorex", "Colorex", "🎨", "#ff6fb1"),
 ]
 
-FEATURED = [  # four per row: slug, name, genre, color; the picture is assets/covers/<slug>.jpg (the game's main menu)
+# Cards per row. It is part of the file path (games/4col/), so a new layout gets new URLs and
+# GitHub's image cache cannot mix old and new card sizes. Update the paths in README.md with it.
+COLS = 4
+FEATURED = [  # slug, name, genre, color; the picture is assets/covers/<slug>.jpg (the game's main menu)
     ("cancan-race", "Cancan Race", "3D toy car racing", "#ffae12"),
     ("moussy", "Moussy", "Cat and mouse chase", "#e0533d"),
     ("atv-rally", "ATV Rally", "Off-road racing", "#c5d92d"),
@@ -347,7 +350,7 @@ def side_card(i, theme):
 def featured_card(i, theme):
     slug, name, genre, color = FEATURED[i]
     t = THEMES[theme]
-    img, w, dx = slot(i % 4, 4)
+    img, w, dx = slot(i % COLS, COLS)
     h, ch, uid = 170, 114, slug.replace("-", "")  # 114 keeps the 16:9 screenshot whole
     body = (f'<defs><clipPath id="c{uid}"><rect x="0.5" y="0.5" width="{w - 1:.1f}" height="{h - 1}" rx="13"/></clipPath>'
             f'<radialGradient id="g{uid}" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" '
@@ -437,7 +440,7 @@ def main():
         for i, item in enumerate(SIDE):
             write(f"cards/{item[0]}-{theme}.svg", side_card(i, theme))
         for i, item in enumerate(FEATURED):
-            write(f"games/{item[0]}-{theme}.svg", featured_card(i, theme))
+            write(f"games/{COLS}col/{item[0]}-{theme}.svg", featured_card(i, theme))
         for k, item in enumerate(GAMES):
             write(f"games/{item[0]}-{theme}.svg", game_tile(k, theme))
     print(f'{len(data.get("repo_names", []))} repos, {data.get("releases", {}).get("total")} releases, '
