@@ -1,5 +1,5 @@
 {
-  "contributions": 989,
+  "contributions": 1018,
   "releases": {
     "total": 63,
     "versions": {
@@ -15,6 +15,7 @@
   },
   "repo_names": [
     "berksemerci/bolzplatz-27",
+    "berksemerci/hackintosh-installer",
     "berksemerci/how-many-almonds",
     "berksemerci/MiningStarterProgram",
     "berksemerci/notch-score",
