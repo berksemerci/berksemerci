@@ -1,8 +1,9 @@
 {
-  "contributions": 1037,
+  "contributions": 1225,
   "releases": {
-    "total": 63,
+    "total": 66,
     "versions": {
+      "berksemerci/hackintosh-installer": "v1.1.0",
       "berksemerci/miningstarterprogram": "v210515.615-beta",
       "berksemerci/notch-score": "v0.2.0",
       "berksemerci/we-hate-pdf": "v1.1.4",
