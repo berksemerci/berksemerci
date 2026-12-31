@@ -71,11 +71,11 @@ COLS = 4
 FEATURED = [  # slug, name, genre, color; the picture is assets/covers/<slug>.jpg (the game's main menu)
     ("cancan-race", "Cancan Race", "3D toy car racing", "#ffae12"),
     ("moussy", "Moussy", "Cat and mouse chase", "#e0533d"),
-    ("atv-rally", "ATV Rally", "Off-road racing", "#c5d92d"),
     ("okey-native", "Okey Native", "3D Okey and 101 Okey", "#2f9e5b"),
+    ("tavla-native", "Tavla Native", "Tavla and Gülbahar", "#c9803f"),
     ("boat-game", "Boat Game", "Realistic sea voyages", "#2f80ed"),
     ("tipi", "Tipi", "Yeti ski survival", "#e5392f"),
-    ("everest", "Everest", "Climbing survival", "#f2a81d"),
+    ("atv-rally", "ATV Rally", "Off-road racing", "#c5d92d"),
     ("son-tas", "Son Taş", "3D curling", "#3b82f6"),
 ]
 
