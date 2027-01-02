@@ -1,16 +1,17 @@
 {
-  "contributions": 1334,
+  "contributions": 1345,
   "releases": {
-    "total": 70,
+    "total": 72,
     "versions": {
       "berksemerci/hackintosh-installer": "v1.1.0",
       "berksemerci/miningstarterprogram": "v210515.615-beta",
       "berksemerci/notch-score": "v0.2.0",
       "berksemerci/we-hate-pdf": "v1.1.4",
       "nidusbyte-tech/imperk": "v2.2.0",
+      "nidusbyte-tech/kor-guard": "v0.1.0",
       "nidusbyte-tech/netalp": "v0.19.0",
       "nidusbyte-tech/papirus": "v1.2.1",
-      "nidusbyte-tech/tarkon": "v1.3.1",
+      "nidusbyte-tech/tarkon": "v1.3.2",
       "nidusbyte-tech/yontu": "v1.4.0"
     }
   },
@@ -30,6 +31,8 @@
     "NidusByte-Tech/netalp",
     "NidusByte-Tech/papirus",
     "NidusByte-Tech/tarkon",
-    "NidusByte-Tech/yontu"
+    "NidusByte-Tech/yontu",
+    "NidusByte-Tech/kargun",
+    "NidusByte-Tech/kor-guard"
   ]
 }
