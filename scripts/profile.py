@@ -37,6 +37,9 @@ THEMES = {
 LANG = {"Rust": "#dea584", "TypeScript": "#3178c6", "JavaScript": "#f1e05a", "Python": "#3572A5",
         "Go": "#00ADD8", "C#": "#178600"}
 
+# The wide card comes first, the others follow NIDUS_COLS per row. Like COLS below, the number is part
+# of the file path (cards/3col/), so update README.md with it.
+NIDUS_COLS = 3
 # kind: what the project is. The version pill is the latest release of repo.
 NIDUS = [
     dict(slug="tarkon", name="Tarkon", repo=f"{ORG}/tarkon", icon="tarkon.svg", bleed=True, accent="#30d5c8",
@@ -45,16 +48,22 @@ NIDUS = [
               "hardware. Zero telemetry, no account, instant offline mode. Ships as a desktop app and a headless CLI."),
     dict(slug="netalp", name="Netalp", repo=f"{ORG}/netalp", icon="netalp.svg", accent="#5b8cff",
          kind="Network repair toolkit", lang="Rust", stack="egui · CLI",
-         desc="Flush DNS, renew IP, switch DNS providers, manage the system proxy and find the clearest Wi-Fi channel."),
+         desc="Flush DNS, renew IP, manage the proxy and find the clearest Wi-Fi channel."),
     dict(slug="papirus", name="Papirus", repo=f"{ORG}/papirus", icon="papirus.svg", bleed=True, accent="#23a692",
          kind="Offline document toolkit", lang="Python", stack="FastAPI · pywebview",
-         desc="Merge, split, compress, convert, OCR, sign and redact PDFs. No sign-up, no cloud, no telemetry."),
+         desc="Merge, split, compress, convert, OCR, sign and redact PDFs. No cloud."),
     dict(slug="imperk", name="Imperk", repo=f"{ORG}/imperk", icon="imperk.svg", accent="#7de8c9",
          kind="Shutdown and sleep timer", lang="Go", stack="Fyne",
-         desc="Schedule a shutdown, restart or sleep after a delay or at a set time. Fully offline."),
+         desc="Schedule a shutdown, restart or sleep after a delay or at a set time."),
     dict(slug="yontu", name="Yontu", repo=f"{ORG}/yontu", icon="yontu.svg", accent="#bb6b45",
          kind="Offline video converter", lang="Rust", stack="egui · FFmpeg",
-         desc="Convert between MP4, MKV, WebM, MOV and AVI, or re-encode to shrink files. Desktop app and CLI."),
+         desc="Convert between MP4, MKV, WebM and more, or re-encode to shrink files."),
+    dict(slug="kargun", name="Kargun", repo=f"{ORG}/kargun", icon="kargun.svg", bleed=True, accent="#ff5500",
+         kind="File recovery and erasure", lang="Rust", stack="Slint",
+         desc="Recover deleted files, or securely erase the ones you never want back."),
+    dict(slug="kor-guard", name="Kor Guard", repo=f"{ORG}/kor-guard", icon="kor-guard.svg", accent="#e84432",
+         kind="Digital footprint manager", lang="Rust", stack="egui · CLI",
+         desc="Find, inventory and clean up your online accounts. On-device and encrypted."),
 ]
 SIDE = [  # slug, name, emoji or icon file, color; all in one row
     ("five-million", "Türkiye in 5M Years", "🌍", "#f5b400"),
@@ -107,7 +116,6 @@ LINE = {
     "globe": "M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.400 5.500 12 3z",
     "mail": "M4 6h16a1 1 0 011 1v10a1 1 0 01-1 1H4a1 1 0 01-1-1V7a1 1 0 011-1zM3.500 7.500l8.500 6 8.500-6",
 }
-GAP = 6  # inner margin of a half-width card; two of them make the gutter
 FULL = 846  # README column width on a desktop profile page
 
 
@@ -232,9 +240,14 @@ def pill(x_right, y, label, color, t):
             f'font-weight="600" fill="{t["text"]}">{escape(label)}</text>')
 
 
-def card(p, theme, versions, side=None):
+def card(p, theme, versions, i=0):
+    """A project card; i is its position among the cards that are not wide."""
     t = THEMES[theme]
-    w, h = (846, 150) if p.get("wide") else (417, 150)
+    wide = p.get("wide")
+    img, w, dx = (FULL, FULL, 0) if wide else slot(i % NIDUS_COLS, NIDUS_COLS)
+    w, size, step = round(w, 1), 13 if wide else 12.5, 19 if wide else 18
+    lines = wrap(p["desc"], size, w - 42, 2)
+    h = 150
     acc = p["accent"]
     uid = p["slug"].replace("-", "")
     out = [
@@ -254,20 +267,16 @@ def card(p, theme, versions, side=None):
                f'height="{44 - 2 * pad}" clip-path="url(#i{uid})" preserveAspectRatio="xMidYMid meet"/>')
     out.append(f'<text x="78" y="39" font-family="{FONT}" font-size="17" font-weight="650" fill="{t["text"]}">'
                f'{escape(p["name"])}</text>'
-               f'<text x="78" y="58" font-family="{FONT}" font-size="12.5" fill="{t["muted"]}">{escape(p["kind"])}</text>')
-    out.append(pill(w - 20, 22, versions.get(p["repo"].lower(), "Source"), acc, t))
-    lines = wrap(p["desc"], 13, w - 44, 2)
-    for i, line in enumerate(lines):
-        out.append(f'<text x="20" y="{90 + i * 19}" font-family="{FONT}" font-size="13" fill="{t["text"]}" '
+               f'<text x="78" y="58" font-family="{FONT}" font-size="{size - 0.5:g}" fill="{t["muted"]}">{escape(p["kind"])}</text>')
+    out.append(pill(w - (20 if wide else 16), 20, versions.get(p["repo"].lower(), "Source"), acc, t))
+    for n, line in enumerate(lines):
+        out.append(f'<text x="20" y="{88 + n * step}" font-family="{FONT}" font-size="{size:g}" fill="{t["text"]}" '
                    f'fill-opacity="0.86">{escape(line)}</text>')
-    out.append(f'<circle cx="26" cy="131" r="5" fill="{LANG[p["lang"]]}"/>'
-               f'<text x="38" y="135" font-family="{FONT}" font-size="12" fill="{t["muted"]}">{escape(p["lang"])}'
+    out.append(f'<circle cx="26" cy="{h - 19}" r="5" fill="{LANG[p["lang"]]}"/>'
+               f'<text x="38" y="{h - 15}" font-family="{FONT}" font-size="12" fill="{t["muted"]}">{escape(p["lang"])}'
                f'<tspan fill="{t["faint"]}">  ·  {escape(p["stack"])}</tspan></text>')
     label = f'{p["name"]}: {p["kind"]}. {p["desc"]}'
-    if side is None:
-        return svg(w, h, "\n".join(out), label)
-    shift = GAP if side == "r" else 0
-    return svg(w + GAP, h, f'<g transform="translate({shift} 0)">' + "\n".join(out) + "</g>", label)
+    return placed("\n".join(out), img, h, dx, label, 5)
 
 
 def glyph(icon, x, y, size, color):
@@ -430,13 +439,9 @@ def main():
         write(f"stats-{theme}.svg", stats(theme, data))
         for i, item in enumerate(LINKS):
             write(f"links/{item[0]}-{theme}.svg", link_button(i, theme))
-        halves = 0
         for p in NIDUS:
-            side = None
-            if not p.get("wide"):
-                side = "lr"[halves % 2]
-                halves += 1
-            write(f'cards/{p["slug"]}-{theme}.svg', card(p, theme, versions, side))
+            i = [q["slug"] for q in NIDUS if not q.get("wide")].index(p["slug"]) if not p.get("wide") else 0
+            write(f'cards/{NIDUS_COLS}col/{p["slug"]}-{theme}.svg', card(p, theme, versions, i))
         for i, item in enumerate(SIDE):
             write(f"cards/{item[0]}-{theme}.svg", side_card(i, theme))
         for i, item in enumerate(FEATURED):
